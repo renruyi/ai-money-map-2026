@@ -1,0 +1,689 @@
+ai_rank,overall_rank,domain,name,niche,visits_6mo,monthly_avg,growth_apr_sep,primary_checkout,similarweb_global_rank,url
+1,13,higgsfield.ai,Higgsfield,Video & image generation,9671010,1611835,3.447,Stripe Checkout,866,https://cashflowing.app/en/sites/higgsfield.ai
+2,18,elevenlabs.io,ElevenLabs,"Voice, music & audio",7261497,1210250,-0.029,Stripe Checkout,1128,https://cashflowing.app/en/sites/elevenlabs.io
+3,19,suno.com,Suno,"Voice, music & audio",6726239,1121040,0.019,Stripe Checkout,445,https://cashflowing.app/en/sites/suno.com
+4,30,opencode.ai,OpenCode,Coding agents & app builders,4218592,703099,1.316,Stripe Checkout,3787,https://cashflowing.app/en/sites/opencode.ai
+5,34,runwayml.com,Runway,Video & image generation,3835287,639215,-0.165,Stripe Checkout,6484,https://cashflowing.app/en/sites/runwayml.com
+6,40,kling.ai,Kling AI,Video & image generation,3023378,503896,-0.224,Stripe Checkout,4135,https://cashflowing.app/en/sites/kling.ai
+7,42,turboscribe.ai,TurboScribe,"Voice, music & audio",2840359,473393,-0.162,Stripe Checkout,1927,https://cashflowing.app/en/sites/turboscribe.ai
+8,51,nousresearch.com,Nous Research,Model APIs & inference,2579094,429849,2.301,Stripe Checkout,,https://cashflowing.app/en/sites/nousresearch.com
+9,59,openart.ai,OpenArt,Video & image generation,2353847,392308,0.109,Stripe Checkout,4197,https://cashflowing.app/en/sites/openart.ai
+10,65,supercool.com,SuperCool,Agents & automation,2142469,357078,1.53,Stripe Payment Links,45497,https://cashflowing.app/en/sites/supercool.com
+11,68,fal.ai,fal,Model APIs & inference,2042583,340431,0.327,Stripe Checkout,14863,https://cashflowing.app/en/sites/fal.ai
+12,71,undetectable.ai,Undetectable AI,"Writing, detection & translation",1987490,331248,-0.441,Stripe Checkout,21946,https://cashflowing.app/en/sites/undetectable.ai
+13,74,tripo3d.ai,Tripo,3D generation,1957358,326226,0.508,Stripe Checkout,5914,https://cashflowing.app/en/sites/tripo3d.ai
+14,76,emergent.sh,Emergent,Coding agents & app builders,1935343,322557,-0.356,Stripe Checkout,,https://cashflowing.app/en/sites/emergent.sh
+15,77,meshy.ai,Meshy,3D generation,1926859,321143,1.085,Stripe Checkout,3710,https://cashflowing.app/en/sites/meshy.ai
+16,93,midjourney.com,Midjourney,Video & image generation,1656081,276014,-0.361,Stripe Checkout,2227,https://cashflowing.app/en/sites/midjourney.com
+17,100,wavespeed.ai,WaveSpeedAI,Model APIs & inference,1579193,263199,0.201,Stripe Checkout,27055,https://cashflowing.app/en/sites/wavespeed.ai
+18,109,minimax.io,MiniMax,Model APIs & inference,1439667,239945,-0.447,Stripe Checkout,10209,https://cashflowing.app/en/sites/minimax.io
+19,116,kimi.ai,Kimi,Model APIs & inference,1362186,227031,8.096,Stripe Checkout,3628,https://cashflowing.app/en/sites/kimi.ai
+20,146,forgegui.com,ForgeGUI,Video & image generation,1015184,169197,2.862,Stripe Checkout,53278,https://cashflowing.app/en/sites/forgegui.com
+21,150,gptzero.me,GPTZero,"Writing, detection & translation",982404,163734,0.121,Stripe Checkout,,https://cashflowing.app/en/sites/gptzero.me
+22,156,kiro.dev,Kiro,Coding agents & app builders,945747,157625,-0.323,Stripe Checkout,,https://cashflowing.app/en/sites/kiro.dev
+23,160,polsia.com,Polsia,Coding agents & app builders,904902,150817,-0.559,Stripe Checkout,25845,https://cashflowing.app/en/sites/polsia.com
+24,167,ollama.com,Ollama,Coding agents & app builders,893404,148901,-0.222,Stripe Checkout,5634,https://cashflowing.app/en/sites/ollama.com
+25,183,invideo.io,invideo AI,Video & image generation,788305,131384,-0.407,Stripe Checkout,,https://cashflowing.app/en/sites/invideo.io
+26,185,viblo.ai,Viblo,Video & image generation,782190,130365,0.069,Stripe Checkout,69652,https://cashflowing.app/en/sites/viblo.ai
+27,197,atlascloud.ai,Atlas Cloud,Model APIs & inference,738334,123056,0.238,Stripe Checkout,41340,https://cashflowing.app/en/sites/atlascloud.ai
+28,211,base44.com,Base44,Coding agents & app builders,691082,115180,-0.818,Stripe Checkout,,https://cashflowing.app/en/sites/base44.com
+29,217,starii.com,Starii,Video & image generation,674880,112480,0.553,Stripe Checkout,,https://cashflowing.app/en/sites/starii.com
+30,247,immersivetranslate.com,Immersive Translate,"Writing, detection & translation",601940,100323,-0.277,Stripe Checkout,19874,https://cashflowing.app/en/sites/immersivetranslate.com
+31,257,paxhistoria.co,Pax Historia,Chatbots & companions,574795,95799,0.094,Stripe Checkout,7442,https://cashflowing.app/en/sites/paxhistoria.co
+32,269,arcads.ai,Arcads,Video & image generation,549277,91546,-0.72,Stripe Checkout,,https://cashflowing.app/en/sites/arcads.ai
+33,275,skywork.ai,Skywork,Coding agents & app builders,535295,89216,0.025,Stripe Checkout,49610,https://cashflowing.app/en/sites/skywork.ai
+34,288,devin.ai,Devin,Coding agents & app builders,508607,84768,0.14,Stripe Checkout,,https://cashflowing.app/en/sites/devin.ai
+35,301,hyperagent.com,Hyperagent,Agents & automation,495409,82568,-0.685,Stripe Checkout,123710,https://cashflowing.app/en/sites/hyperagent.com
+36,330,brain.fm,Brain.fm,"Voice, music & audio",452179,75363,,Stripe Checkout,,https://cashflowing.app/en/sites/brain.fm
+37,352,mage.space,Mage,Video & image generation,430702,71784,1.721,Stripe Checkout,18133,https://cashflowing.app/en/sites/mage.space
+38,366,crushon.ai,CrushOn.AI,Chatbots & companions,415679,69280,-0.619,PayPal,1407,https://cashflowing.app/en/sites/crushon.ai
+39,372,clipto.com,Clipto,Productivity & meetings,412105,68684,-0.534,Stripe Checkout,37599,https://cashflowing.app/en/sites/clipto.com
+40,375,kalodata.com,Kalodata,Model APIs & inference,408885,68148,0.018,Stripe Checkout,29417,https://cashflowing.app/en/sites/kalodata.com
+41,423,facelessreels.com,FacelessReels,Video & image generation,359662,59944,-0.185,Stripe Checkout,66121,https://cashflowing.app/en/sites/facelessreels.com
+42,445,commandcode.ai,Command Code,Coding agents & app builders,336779,56130,6.895,Stripe Checkout,20902,https://cashflowing.app/en/sites/commandcode.ai
+43,446,leonardo.ai,Leonardo.Ai,Video & image generation,336666,56111,-0.288,Stripe Checkout,,https://cashflowing.app/en/sites/leonardo.ai
+44,470,tavily.com,Tavily,Model APIs & inference,322513,53752,1.98,Stripe Checkout,,https://cashflowing.app/en/sites/tavily.com
+45,487,topview.ai,Topview,Video & image generation,314250,52375,0.226,Stripe Checkout,24229,https://cashflowing.app/en/sites/topview.ai
+46,528,sandcastles.ai,Sandcastles,"Writing, detection & translation",286826,47804,0.221,Stripe Checkout,,https://cashflowing.app/en/sites/sandcastles.ai
+47,529,cursor.sh,Cursor,Coding agents & app builders,285956,47659,-0.25,Stripe Checkout,,https://cashflowing.app/en/sites/cursor.sh
+48,545,uare.ai,Uare.ai,Chatbots & companions,281363,46894,,Stripe Checkout,,https://cashflowing.app/en/sites/uare.ai
+49,565,searchatlas.com,Search Atlas,"Marketing, ads & SEO",270337,45056,-0.909,Stripe Checkout,,https://cashflowing.app/en/sites/searchatlas.com
+50,575,blackbox.ai,Blackbox AI,Coding agents & app builders,266553,44426,-1,Stripe Checkout,,https://cashflowing.app/en/sites/blackbox.ai
+51,579,dzine.ai,Dzine,Video & image generation,265354,44226,-0.729,Stripe Checkout,75176,https://cashflowing.app/en/sites/dzine.ai
+52,582,trysoro.com,Soro,"Writing, detection & translation",264780,44130,-0.073,Stripe Checkout,112180,https://cashflowing.app/en/sites/trysoro.com
+53,585,nim.video,Nim,Video & image generation,262334,43722,-0.818,Stripe Checkout,128450,https://cashflowing.app/en/sites/nim.video
+54,588,hailuoai.video,Hailuo AI,Video & image generation,259838,43306,1.457,Stripe Checkout,16716,https://cashflowing.app/en/sites/hailuoai.video
+55,590,makeugc.ai,MakeUGC,Video & image generation,259102,43184,-0.358,Stripe Checkout,,https://cashflowing.app/en/sites/makeugc.ai
+56,603,chatlyai.app,Chatly,Chatbots & companions,254894,42482,-0.918,Stripe Checkout,83960,https://cashflowing.app/en/sites/chatlyai.app
+57,615,consensus.app,Consensus,Search & data,244677,40780,-0.556,Stripe Checkout,8937,https://cashflowing.app/en/sites/consensus.app
+58,623,turbo.ai,Turbo AI,Study & education,239768,39961,0.289,Stripe Checkout,25366,https://cashflowing.app/en/sites/turbo.ai
+59,669,eden-chat.com,EdenChat,Chatbots & companions,218284,36381,-0.015,Stripe Checkout,19250,https://cashflowing.app/en/sites/eden-chat.com
+60,673,compilatio.net,Compilatio,"Writing, detection & translation",217195,36199,-0.13,Stripe Checkout,,https://cashflowing.app/en/sites/compilatio.net
+61,680,runable.com,Runable,Coding agents & app builders,215225,35871,-0.523,Stripe Checkout,46405,https://cashflowing.app/en/sites/runable.com
+62,725,neosapien.ai,NeoSapien,Productivity & meetings,198814,33136,,Razorpay,152326,https://cashflowing.app/en/sites/neosapien.ai
+63,730,innjoy.ai,Innjoy,Model APIs & inference,196778,32796,-1,PayPal,,https://cashflowing.app/en/sites/innjoy.ai
+64,740,ooc.ai,OOC,Chatbots & companions,193519,32253,,Stripe Checkout,19896,https://cashflowing.app/en/sites/ooc.ai
+65,752,muapi.ai,MuAPI,Model APIs & inference,190153,31692,0.031,Stripe Checkout,98977,https://cashflowing.app/en/sites/muapi.ai
+66,759,typeless.com,Typeless,"Writing, detection & translation",187706,31284,0.22,Stripe Checkout,74669,https://cashflowing.app/en/sites/typeless.com
+67,761,pixlr.com,Pixlr,Video & image generation,187367,31228,0.257,Stripe Checkout,6716,https://cashflowing.app/en/sites/pixlr.com
+68,772,getmerlin.in,Merlin,Chatbots & companions,182812,30469,1.101,Stripe Checkout,47778,https://cashflowing.app/en/sites/getmerlin.in
+69,775,gizmo.ai,Gizmo,Study & education,182413,30402,0.454,Stripe Checkout,,https://cashflowing.app/en/sites/gizmo.ai
+70,779,vidrush.ai,VidRush,Video & image generation,181664,30277,4.918,Stripe Checkout,,https://cashflowing.app/en/sites/vidrush.ai
+71,782,emochi.com,Emochi,Chatbots & companions,181254,30209,0.576,Stripe Checkout,1081,https://cashflowing.app/en/sites/emochi.com
+72,785,vidu.com,Vidu,Video & image generation,180833,30139,-0.621,Stripe Checkout,24955,https://cashflowing.app/en/sites/vidu.com
+73,793,deevid.ai,DeeVid AI,Video & image generation,178037,29673,-0.298,Stripe Checkout,13704,https://cashflowing.app/en/sites/deevid.ai
+74,796,pangram.com,Pangram,"Writing, detection & translation",177808,29635,1.315,Stripe Checkout,17751,https://cashflowing.app/en/sites/pangram.com
+75,807,solvely.ai,Solvely,"Writing, detection & translation",174655,29109,1.929,Stripe Checkout,27092,https://cashflowing.app/en/sites/solvely.ai
+76,822,goenhance.ai,GoEnhance AI,Video & image generation,169674,28279,0.565,Stripe Checkout,85782,https://cashflowing.app/en/sites/goenhance.ai
+77,829,lovart.ai,Lovart,Video & image generation,167425,27904,-0.356,Stripe Checkout,22332,https://cashflowing.app/en/sites/lovart.ai
+78,850,scite.ai,scite,Search & data,161790,26965,-0.205,Stripe Checkout,60897,https://cashflowing.app/en/sites/scite.ai
+79,860,pixverse.ai,PixVerse,Video & image generation,159671,26612,-0.763,PayPal,,https://cashflowing.app/en/sites/pixverse.ai
+80,861,ideogram.ai,Ideogram,Video & image generation,159563,26594,-0.646,Stripe Checkout,15675,https://cashflowing.app/en/sites/ideogram.ai
+81,864,hedra.com,Hedra,Video & image generation,159071,26512,0.257,Stripe Checkout,43740,https://cashflowing.app/en/sites/hedra.com
+82,873,evolink.ai,EvoLink,Model APIs & inference,157545,26258,-0.389,Stripe Checkout,122007,https://cashflowing.app/en/sites/evolink.ai
+83,876,parakeet-ai.com,Parakeet AI,Productivity & meetings,157147,26191,-0.403,Stripe Checkout,48598,https://cashflowing.app/en/sites/parakeet-ai.com
+84,886,creatify.ai,Creatify,Video & image generation,155185,25864,-0.034,Stripe Checkout,,https://cashflowing.app/en/sites/creatify.ai
+85,888,nano-gpt.com,NanoGPT,Model APIs & inference,154923,25821,1.458,Stripe Checkout,45389,https://cashflowing.app/en/sites/nano-gpt.com
+86,903,getstanley.ai,Stanley,"Marketing, ads & SEO",151556,25259,1.615,Stripe Payment Links,154970,https://cashflowing.app/en/sites/getstanley.ai
+87,911,plaud.ai,PLAUD,Productivity & meetings,149521,24920,0.302,Stripe Checkout,,https://cashflowing.app/en/sites/plaud.ai
+88,921,elevenreader.io,ElevenReader,"Voice, music & audio",147439,24573,3.703,Stripe Checkout,28759,https://cashflowing.app/en/sites/elevenreader.io
+89,932,akool.com,AKOOL,Video & image generation,144848,24141,-0.682,Stripe Checkout,39826,https://cashflowing.app/en/sites/akool.com
+90,949,recraft.ai,Recraft,Video & image generation,141551,23592,0.148,Stripe Checkout,36239,https://cashflowing.app/en/sites/recraft.ai
+91,963,sogni.ai,Sogni,Video & image generation,138937,23156,,Stripe Checkout,,https://cashflowing.app/en/sites/sogni.ai
+92,967,acestudio.ai,ACE Studio,"Voice, music & audio",138268,23045,-0.287,Stripe Checkout,38171,https://cashflowing.app/en/sites/acestudio.ai
+93,968,heygen.com,HeyGen,Video & image generation,138058,23010,-0.074,Stripe Checkout,,https://cashflowing.app/en/sites/heygen.com
+94,973,studley.ai,Studley AI,Study & education,136921,22820,-0.422,Stripe Checkout,38907,https://cashflowing.app/en/sites/studley.ai
+95,1000,jobcopilot.com,JobCopilot,Productivity & meetings,132049,22008,-0.031,Stripe Checkout,45821,https://cashflowing.app/en/sites/jobcopilot.com
+96,1009,ai-pro.org,AI Pro,Chatbots & companions,128959,21493,-0.242,Stripe Checkout,73872,https://cashflowing.app/en/sites/ai-pro.org
+97,1012,customuse.com,Customuse,3D generation,127455,21243,-0.166,Stripe Checkout,93014,https://cashflowing.app/en/sites/customuse.com
+98,1013,mammouth.ai,Mammouth AI,Chatbots & companions,127413,21236,-0.386,Stripe Checkout,27394,https://cashflowing.app/en/sites/mammouth.ai
+99,1015,runninghub.ai,RunningHub,Video & image generation,126984,21164,-0.351,Stripe Payment Links,12721,https://cashflowing.app/en/sites/runninghub.ai
+100,1020,rork.com,Rork,Coding agents & app builders,126346,21058,0.126,Stripe Checkout,61270,https://cashflowing.app/en/sites/rork.com
+101,1031,a2e.ai,A2E,Video & image generation,124256,20709,-1,Stripe Checkout,,https://cashflowing.app/en/sites/a2e.ai
+102,1042,whatbrandonthinks.com,What Brandon Thinks,Lifestyle & wellbeing,122243,20374,,Stripe Checkout,171066,https://cashflowing.app/en/sites/whatbrandonthinks.com
+103,1051,dreamfaceapp.com,DreamFace,Video & image generation,121110,20185,-0.364,Stripe Checkout,112486,https://cashflowing.app/en/sites/dreamfaceapp.com
+104,1065,collegize.ai,Collegize,Study & education,119866,19978,-0.436,Stripe Checkout,158314,https://cashflowing.app/en/sites/collegize.ai
+105,1092,digen.ai,DiGen,Video & image generation,114883,19147,-0.885,Stripe Checkout,11102,https://cashflowing.app/en/sites/digen.ai
+106,1093,get-ryze.ai,Ryze,"Marketing, ads & SEO",114658,19110,0.43,Stripe Checkout,152435,https://cashflowing.app/en/sites/get-ryze.ai
+107,1105,deepseek.com,DeepSeek,Model APIs & inference,112568,18761,2.192,PayPal,,https://cashflowing.app/en/sites/deepseek.com
+108,1109,bfl.ai,Black Forest Labs,Video & image generation,111933,18656,1.022,Stripe Checkout,,https://cashflowing.app/en/sites/bfl.ai
+109,1113,babylovegrowth.ai,BabyLoveGrowth,"Writing, detection & translation",111235,18539,0.006,Stripe Checkout,222280,https://cashflowing.app/en/sites/babylovegrowth.ai
+110,1119,kilo.ai,Kilo Code,Coding agents & app builders,110096,18349,-0.484,Stripe Checkout,,https://cashflowing.app/en/sites/kilo.ai
+111,1131,superscale.ai,Superscale,Video & image generation,108818,18136,0.72,Stripe Checkout,204806,https://cashflowing.app/en/sites/superscale.ai
+112,1134,imagine.art,Imagine Art,Video & image generation,108462,18077,,Stripe Checkout,20443,https://cashflowing.app/en/sites/imagine.art
+113,1137,adspirer.ai,Adspirer,"Marketing, ads & SEO",108377,18063,4.623,Stripe Checkout,432067,https://cashflowing.app/en/sites/adspirer.ai
+114,1138,aigocode.com,AigoCode,Model APIs & inference,108343,18057,-0.759,Stripe Checkout,1466035,https://cashflowing.app/en/sites/aigocode.com
+115,1142,seedance2.ai,Seedance 2,Video & image generation,107646,17941,-1,Stripe Checkout,551484,https://cashflowing.app/en/sites/seedance2.ai
+116,1156,abacus.ai,Abacus.AI,Agents & automation,106121,17687,1.935,Stripe Checkout,,https://cashflowing.app/en/sites/abacus.ai
+117,1165,talkie-ai.com,Talkie,Chatbots & companions,105313,17552,-0.296,Stripe Checkout,6080,https://cashflowing.app/en/sites/talkie-ai.com
+118,1171,questner.ai,Questner,Chatbots & companions,104634,17439,,Stripe Checkout,58119,https://cashflowing.app/en/sites/questner.ai
+119,1188,evoto.ai,Evoto,Video & image generation,101169,16862,0.683,Stripe Checkout,40841,https://cashflowing.app/en/sites/evoto.ai
+120,1191,magiclight.ai,MagicLight,Video & image generation,100636,16773,-0.047,Stripe Checkout,30886,https://cashflowing.app/en/sites/magiclight.ai
+121,1195,letaido.com,Letaido,"Marketing, ads & SEO",100099,16683,-0.167,Stripe Checkout,594623,https://cashflowing.app/en/sites/letaido.com
+122,1197,b.ai,B.AI,Model APIs & inference,100010,16668,0.137,Stripe Checkout,,https://cashflowing.app/en/sites/b.ai
+123,1205,easemate.ai,EaseMate AI,Study & education,99027,16505,0.089,Stripe Checkout,17670,https://cashflowing.app/en/sites/easemate.ai
+124,1211,inworld.ai,Inworld,"Voice, music & audio",98286,16381,2.007,Stripe Checkout,,https://cashflowing.app/en/sites/inworld.ai
+125,1222,kaze.ai,Kaze,Video & image generation,96552,16092,1.019,Stripe Checkout,38920,https://cashflowing.app/en/sites/kaze.ai
+126,1227,pixelcut.ai,Pixelcut,Video & image generation,95844,15974,0.2,Stripe Checkout,5622,https://cashflowing.app/en/sites/pixelcut.ai
+127,1229,redquill.net,RedQuill,"Writing, detection & translation",95536,15923,,Stripe Checkout,21175,https://cashflowing.app/en/sites/redquill.net
+128,1234,flora.ai,FLORA,Video & image generation,95196,15866,-0.048,Stripe Checkout,,https://cashflowing.app/en/sites/flora.ai
+129,1236,plusdocs.com,PlusDocs,Productivity & meetings,94845,15808,-0.386,Stripe Checkout,,https://cashflowing.app/en/sites/plusdocs.com
+130,1239,outrank.so,Outrank,"Writing, detection & translation",94494,15749,0.351,Stripe Checkout,211067,https://cashflowing.app/en/sites/outrank.so
+131,1244,aquavoice.com,Aqua Voice,"Writing, detection & translation",93094,15516,-0.048,Stripe Checkout,,https://cashflowing.app/en/sites/aquavoice.com
+132,1249,ecombos.ai,Ecombos,Video & image generation,92076,15346,6.226,Stripe Checkout,1371404,https://cashflowing.app/en/sites/ecombos.ai
+133,1256,wron.ai,Wron,Coding agents & app builders,91459,15243,,Stripe Checkout,77706,https://cashflowing.app/en/sites/wron.ai
+134,1272,lalal.ai,LALAL.AI,"Voice, music & audio",89702,14950,-0.143,Stripe Checkout,25140,https://cashflowing.app/en/sites/lalal.ai
+135,1273,chatboxai.app,Chatbox AI,Chatbots & companions,89680,14947,-0.223,Stripe Checkout,65069,https://cashflowing.app/en/sites/chatboxai.app
+136,1287,neosapien.xyz,NeoSapien,Productivity & meetings,87610,14602,-1,Razorpay,,https://cashflowing.app/en/sites/neosapien.xyz
+137,1303,faceless.video,Faceless.video,Video & image generation,85528,14255,-1,Stripe Checkout,129715,https://cashflowing.app/en/sites/faceless.video
+138,1310,sync.so,Sync,Video & image generation,84672,14112,-0.114,Stripe Checkout,172063,https://cashflowing.app/en/sites/sync.so
+139,1312,wayin.ai,WayinVideo,Productivity & meetings,84450,14075,0.365,Stripe Checkout,25902,https://cashflowing.app/en/sites/wayin.ai
+140,1325,sakana.ai,Sakana AI,Chatbots & companions,82846,13808,,Stripe Checkout,,https://cashflowing.app/en/sites/sakana.ai
+141,1329,tryatria.com,Atria,"Marketing, ads & SEO",82321,13720,2.358,Stripe Checkout,,https://cashflowing.app/en/sites/tryatria.com
+142,1332,klifgen.app,Klifgen,Video & image generation,82122,13687,2.532,Stripe Payment Links,86706,https://cashflowing.app/en/sites/klifgen.app
+143,1335,cleanup.pictures,Cleanup.pictures,Video & image generation,81698,13616,-0.298,Stripe Checkout,57536,https://cashflowing.app/en/sites/cleanup.pictures
+144,1341,atoms.dev,Atoms,Coding agents & app builders,81258,13543,-0.767,Stripe Checkout,93165,https://cashflowing.app/en/sites/atoms.dev
+145,1349,stealthwriter.ai,StealthWriter,"Writing, detection & translation",80700,13450,-0.874,Stripe Checkout,25711,https://cashflowing.app/en/sites/stealthwriter.ai
+146,1350,apimart.ai,APIMart,Model APIs & inference,80696,13449,,PayPal,118269,https://cashflowing.app/en/sites/apimart.ai
+147,1355,onghost.com,Ghost,Agents & automation,80397,13400,-1,Stripe Checkout,,https://cashflowing.app/en/sites/onghost.com
+148,1356,ecom-magic.ai,Ecom Magic,Video & image generation,80259,13377,-1,Stripe Checkout,1151468,https://cashflowing.app/en/sites/ecom-magic.ai
+149,1359,moises.ai,Moises,"Voice, music & audio",80194,13366,0.111,Stripe Checkout,,https://cashflowing.app/en/sites/moises.ai
+150,1360,math-gpt.org,MathGPT,Study & education,80015,13336,-0.502,Stripe Checkout,28121,https://cashflowing.app/en/sites/math-gpt.org
+151,1366,getautoseo.com,AutoSEO,"Writing, detection & translation",79476,13246,,Stripe Checkout,296428,https://cashflowing.app/en/sites/getautoseo.com
+152,1370,anara.com,Anara,Productivity & meetings,78995,13166,-0.261,Stripe Checkout,28716,https://cashflowing.app/en/sites/anara.com
+153,1377,mitte.ai,Mitte,Video & image generation,78291,13049,-0.471,Stripe Checkout,213083,https://cashflowing.app/en/sites/mitte.ai
+154,1381,flova.ai,Flova,Video & image generation,77955,12993,-0.037,Stripe Checkout,84754,https://cashflowing.app/en/sites/flova.ai
+155,1388,kapwing.com,Kapwing,Video & image generation,77235,12873,-0.186,Stripe Checkout,10166,https://cashflowing.app/en/sites/kapwing.com
+156,1406,freebeat.ai,Freebeat,Video & image generation,75803,12634,-0.522,Stripe Checkout,48046,https://cashflowing.app/en/sites/freebeat.ai
+157,1419,limova.ai,Limova,Agents & automation,74959,12493,0.927,Stripe Payment Links,414782,https://cashflowing.app/en/sites/limova.ai
+158,1421,getartcraft.com,Artcraft,Video & image generation,74724,12454,,Stripe Checkout,,https://cashflowing.app/en/sites/getartcraft.com
+159,1426,enrichlabs.ai,Enrich Labs,"Marketing, ads & SEO",74473,12412,,Stripe Checkout,,https://cashflowing.app/en/sites/enrichlabs.ai
+160,1438,marblism.com,Marblism,Agents & automation,73551,12259,-0.82,Stripe Checkout,,https://cashflowing.app/en/sites/marblism.com
+161,1440,moonshot.ai,Moonshot AI,Model APIs & inference,73402,12234,-1,Stripe Checkout,,https://cashflowing.app/en/sites/moonshot.ai
+162,1441,chutes.ai,Chutes,Model APIs & inference,73340,12223,0.426,Stripe Checkout,120543,https://cashflowing.app/en/sites/chutes.ai
+163,1448,budgetpixel.com,BudgetPixel,Model APIs & inference,72826,12138,-0.748,Stripe Checkout,84226,https://cashflowing.app/en/sites/budgetpixel.com
+164,1449,agnes-ai.com,Agnes AI,Model APIs & inference,72718,12120,,Stripe Checkout,,https://cashflowing.app/en/sites/agnes-ai.com
+165,1456,giftsong.ai,GiftSong,"Voice, music & audio",72225,12038,,Stripe Checkout,177370,https://cashflowing.app/en/sites/giftsong.ai
+166,1460,cto.new,cto.new,Coding agents & app builders,71883,11981,5.378,Stripe Checkout,143752,https://cashflowing.app/en/sites/cto.new
+167,1472,maxfusion.ai,MaxFusion,Video & image generation,70948,11825,0.455,Stripe Checkout,,https://cashflowing.app/en/sites/maxfusion.ai
+168,1484,newly.app,Newly,Coding agents & app builders,70208,11701,2.119,Stripe Checkout,184907,https://cashflowing.app/en/sites/newly.app
+169,1491,fetra.ai,Fetra,Video & image generation,69866,11644,,Stripe Checkout,831212,https://cashflowing.app/en/sites/fetra.ai
+170,1492,sendfame.com,SendFame,"Voice, music & audio",69586,11598,-1,Stripe Checkout,201055,https://cashflowing.app/en/sites/sendfame.com
+171,1496,mulerun.com,MuleRun,Agents & automation,69484,11581,-0.797,Stripe Checkout,144578,https://cashflowing.app/en/sites/mulerun.com
+172,1511,enhancor.ai,Enhancor,Video & image generation,67474,11246,-0.268,Stripe Checkout,,https://cashflowing.app/en/sites/enhancor.ai
+173,1521,scalios.ai,Scalios,Search & data,66984,11164,-0.304,Stripe Checkout,,https://cashflowing.app/en/sites/scalios.ai
+174,1523,magichour.ai,Magic Hour,Video & image generation,66936,11156,0.374,Stripe Checkout,17573,https://cashflowing.app/en/sites/magichour.ai
+175,1533,syllaby.io,Syllaby,Video & image generation,66357,11060,-0.766,Stripe Checkout,,https://cashflowing.app/en/sites/syllaby.io
+176,1537,jenni.ai,Jenni AI,"Writing, detection & translation",66273,11046,-0.193,Stripe Checkout,,https://cashflowing.app/en/sites/jenni.ai
+177,1540,hi3d.ai,Hi3D,3D generation,66077,11013,,Stripe Checkout,26393,https://cashflowing.app/en/sites/hi3d.ai
+178,1541,tactiq.io,Tactiq,Productivity & meetings,66041,11007,0.077,Stripe Checkout,,https://cashflowing.app/en/sites/tactiq.io
+179,1542,revid.ai,Revid,Video & image generation,65912,10985,-0.45,Stripe Checkout,86312,https://cashflowing.app/en/sites/revid.ai
+180,1543,usefastlane.ai,Fastlane,Video & image generation,65782,10964,0.89,Stripe Checkout,,https://cashflowing.app/en/sites/usefastlane.ai
+181,1552,kira.art,Kira,Video & image generation,64979,10830,6.681,Stripe Checkout,16988,https://cashflowing.app/en/sites/kira.art
+182,1561,aicofounder.com,Buildpad,Agents & automation,64464,10744,-1,Stripe Checkout,8306575,https://cashflowing.app/en/sites/aicofounder.com
+183,1564,knightvision.tech,Knight Vision,Video & image generation,64071,10679,0.333,Stripe Checkout,1015978,https://cashflowing.app/en/sites/knightvision.tech
+184,1586,sondo.ai,Sondo,Video & image generation,62639,10440,0.033,Stripe Checkout,225218,https://cashflowing.app/en/sites/sondo.ai
+185,1588,buildpad.io,Buildpad,Agents & automation,62522,10420,,Stripe Checkout,310684,https://cashflowing.app/en/sites/buildpad.io
+186,1602,syntx.ai,SYNTX,Chatbots & companions,61607,10268,-0.224,Stripe Checkout,12908,https://cashflowing.app/en/sites/syntx.ai
+187,1606,studyfetch.com,StudyFetch,Study & education,61431,10239,-0.001,Stripe Checkout,23259,https://cashflowing.app/en/sites/studyfetch.com
+188,1638,domoai.app,DomoAI,Video & image generation,59003,9834,-0.724,Stripe Checkout,25516,https://cashflowing.app/en/sites/domoai.app
+189,1670,hypnopixels.com,Hypnopixels,Video & image generation,57248,9541,,PayPal,71113,https://cashflowing.app/en/sites/hypnopixels.com
+190,1671,ninjachat.ai,NinjaChat,Chatbots & companions,57244,9541,2.057,Stripe Checkout,42394,https://cashflowing.app/en/sites/ninjachat.ai
+191,1685,tokenrouter.com,TokenRouter,Model APIs & inference,56773,9462,,Stripe Checkout,56432,https://cashflowing.app/en/sites/tokenrouter.com
+192,1695,ai33.pro,Ai33.Pro,"Voice, music & audio",56173,9362,-0.469,PayPal,249490,https://cashflowing.app/en/sites/ai33.pro
+193,1696,verdent.ai,Verdent,Coding agents & app builders,56145,9358,-0.318,Stripe Checkout,108673,https://cashflowing.app/en/sites/verdent.ai
+194,1700,runcomfy.com,RunComfy,Model APIs & inference,55890,9315,-0.163,Stripe Checkout,115498,https://cashflowing.app/en/sites/runcomfy.com
+195,1719,cherryin.ai,CherryIN,Model APIs & inference,54759,9127,-1,Stripe Checkout,,https://cashflowing.app/en/sites/cherryin.ai
+196,1740,thetawave.ai,ThetaWave,Study & education,53888,8981,-0.616,Stripe Checkout,90441,https://cashflowing.app/en/sites/thetawave.ai
+197,1741,airealm.com,AI Realm,Chatbots & companions,53843,8974,0.934,Stripe Payment Links,55375,https://cashflowing.app/en/sites/airealm.com
+198,1745,buildy.ai,Buildy,Agents & automation,53755,8959,-1,Stripe Checkout,414957,https://cashflowing.app/en/sites/buildy.ai
+199,1752,poyo.ai,Poyo,Model APIs & inference,53375,8896,2.242,Stripe Checkout,296850,https://cashflowing.app/en/sites/poyo.ai
+200,1755,pagepilot.ai,PagePilot,"Marketing, ads & SEO",53187,8865,-1,Stripe Checkout,97795,https://cashflowing.app/en/sites/pagepilot.ai
+201,1757,surething.io,SureThing,Agents & automation,53138,8856,,Stripe Checkout,519559,https://cashflowing.app/en/sites/surething.io
+202,1776,liggo.love,Liggo,"Writing, detection & translation",52154,8692,-0.435,Stripe Checkout,148704,https://cashflowing.app/en/sites/liggo.love
+203,1784,janitorai.com,Janitor AI,Chatbots & companions,51572,8595,,Stripe Checkout,216,https://cashflowing.app/en/sites/janitorai.com
+204,1788,heroz.jp,HEROZ,Professional & business,51442,8574,-0.256,Stripe Checkout,,https://cashflowing.app/en/sites/heroz.jp
+205,1808,lovable.app,Lovable,Coding agents & app builders,50398,8400,-0.781,Stripe Payment Links,856,https://cashflowing.app/en/sites/lovable.app
+206,1809,stealthgpt.ai,StealthGPT,"Writing, detection & translation",50359,8393,-0.433,Stripe Checkout,150946,https://cashflowing.app/en/sites/stealthgpt.ai
+207,1818,sjinn.ai,Sjinn,Video & image generation,49737,8290,-1,Stripe Checkout,193282,https://cashflowing.app/en/sites/sjinn.ai
+208,1845,honcho.dev,Honcho,Agents & automation,48351,8059,-1,Stripe Checkout,,https://cashflowing.app/en/sites/honcho.dev
+209,1853,tweethunter.io,Tweet Hunter,"Writing, detection & translation",48154,8026,-0.495,Stripe Checkout,,https://cashflowing.app/en/sites/tweethunter.io
+210,1857,videdge.ai,VidEdge,Video & image generation,47911,7985,-0.284,Stripe Checkout,436764,https://cashflowing.app/en/sites/videdge.ai
+211,1860,huddlemate.ai,HuddleMate,Productivity & meetings,47854,7976,,Stripe Checkout,,https://cashflowing.app/en/sites/huddlemate.ai
+212,1867,aiprm.com,AIPRM,Productivity & meetings,47349,7892,0.633,Stripe Checkout,,https://cashflowing.app/en/sites/aiprm.com
+213,1878,fathom.video,Fathom,Productivity & meetings,47043,7841,-0.738,Stripe Checkout,11511,https://cashflowing.app/en/sites/fathom.video
+214,1881,voc.ai,VOC.AI,Search & data,46876,7813,-0.719,Stripe Checkout,,https://cashflowing.app/en/sites/voc.ai
+215,1889,geminigen.ai,GeminiGen,Video & image generation,46562,7760,-1,Stripe Checkout,534274,https://cashflowing.app/en/sites/geminigen.ai
+216,1890,jina.ai,Jina AI,Model APIs & inference,46481,7747,-0.693,Stripe Checkout,138850,https://cashflowing.app/en/sites/jina.ai
+217,1905,klap.app,Klap,Video & image generation,45911,7652,,Stripe Checkout,86185,https://cashflowing.app/en/sites/klap.app
+218,1918,snapgen.ai,SnapGen,Video & image generation,45529,7588,,Stripe Checkout,26561,https://cashflowing.app/en/sites/snapgen.ai
+219,1923,tasklet.ai,Tasklet,Agents & automation,45169,7528,1.619,Stripe Checkout,71377,https://cashflowing.app/en/sites/tasklet.ai
+220,1943,spicywriter.com,Spicy Writer,"Writing, detection & translation",44343,7391,1.452,Stripe Checkout,27703,https://cashflowing.app/en/sites/spicywriter.com
+221,1945,magica.com,Magica,Video & image generation,44186,7364,2.298,Stripe Checkout,123362,https://cashflowing.app/en/sites/magica.com
+222,1962,fyxer.com,Fyxer,Productivity & meetings,43352,7225,-1,Stripe Checkout,,https://cashflowing.app/en/sites/fyxer.com
+223,1966,flux-context.org,Flux Context,Video & image generation,43134,7189,0.645,Stripe Checkout,150848,https://cashflowing.app/en/sites/flux-context.org
+224,1975,naturalreaders.com,NaturalReader,"Voice, music & audio",42788,7131,1.105,Stripe Checkout,20796,https://cashflowing.app/en/sites/naturalreaders.com
+225,2005,miniapps.ai,MiniApps,Chatbots & companions,41367,6895,-1,Stripe Checkout,19641,https://cashflowing.app/en/sites/miniapps.ai
+226,2011,zerogpt.com,ZeroGPT,"Writing, detection & translation",41154,6859,-0.446,Stripe Checkout,2311,https://cashflowing.app/en/sites/zerogpt.com
+227,2020,amboras.com,Amboras,Coding agents & app builders,40870,6812,,Stripe Checkout,,https://cashflowing.app/en/sites/amboras.com
+228,2021,contentbuddy.ai,ContentBuddy,"Marketing, ads & SEO",40840,6807,-1,Stripe Checkout,1346730,https://cashflowing.app/en/sites/contentbuddy.ai
+229,2023,lawexa.com,Lawexa,Professional & business,40788,6798,,Paystack,1549620,https://cashflowing.app/en/sites/lawexa.com
+230,2027,academi.cx,academi.cx,"Writing, detection & translation",40746,6791,-0.746,Stripe Checkout,146677,https://cashflowing.app/en/sites/academi.cx
+231,2036,hitpaw.com,HitPaw,Video & image generation,40405,6734,-1,PayPal,,https://cashflowing.app/en/sites/hitpaw.com
+232,2037,weshop.ai,WeShop AI,Video & image generation,40388,6731,-1,Stripe Checkout,33288,https://cashflowing.app/en/sites/weshop.ai
+233,2041,youmind.com,YouMind,Productivity & meetings,40278,6713,1.161,Stripe Checkout,35694,https://cashflowing.app/en/sites/youmind.com
+234,2054,motion.so,Motion,Video & image generation,39487,6581,,Stripe Checkout,168837,https://cashflowing.app/en/sites/motion.so
+235,2063,1of10.com,1of10,"Marketing, ads & SEO",39240,6540,1.218,Stripe Checkout,102965,https://cashflowing.app/en/sites/1of10.com
+236,2074,famous.ai,Famous.ai,Coding agents & app builders,38978,6496,,Stripe Payment Links,,https://cashflowing.app/en/sites/famous.ai
+237,2092,makebestmusic.com,MakeBestMusic,"Voice, music & audio",38310,6385,-0.554,Stripe Checkout,101106,https://cashflowing.app/en/sites/makebestmusic.com
+238,2097,pslscale.com,PSL Scale,Lifestyle & wellbeing,38191,6365,,Stripe Checkout,194042,https://cashflowing.app/en/sites/pslscale.com
+239,2099,komiko.app,Komiko,Video & image generation,38152,6359,-1,Stripe Payment Links,36679,https://cashflowing.app/en/sites/komiko.app
+240,2119,siliconflow.com,SiliconFlow,Model APIs & inference,37554,6259,-1,Stripe Checkout,342832,https://cashflowing.app/en/sites/siliconflow.com
+241,2130,lunostudio.ai,Luno Studio,Video & image generation,37365,6228,,Stripe Checkout,681805,https://cashflowing.app/en/sites/lunostudio.ai
+242,2131,notegpt.io,NoteGPT,Study & education,37365,6228,-1,Stripe Checkout,7590,https://cashflowing.app/en/sites/notegpt.io
+243,2134,soundseed.app,SoundSeed,"Voice, music & audio",37255,6209,,Stripe Checkout,204726,https://cashflowing.app/en/sites/soundseed.app
+244,2160,glideapps.com,Glide,Coding agents & app builders,36639,6107,-1,Stripe Checkout,,https://cashflowing.app/en/sites/glideapps.com
+245,2186,onspace.ai,OnSpace,Coding agents & app builders,35834,5972,-1,Stripe Checkout,184143,https://cashflowing.app/en/sites/onspace.ai
+246,2187,freellmapi.co,Free LLM API,Model APIs & inference,35797,5966,,Stripe Checkout,241546,https://cashflowing.app/en/sites/freellmapi.co
+247,2189,kakiyo.com,Kakiyo,Agents & automation,35710,5952,-1,Stripe Checkout,,https://cashflowing.app/en/sites/kakiyo.com
+248,2192,blockgpt.ai,BlockGPT,3D generation,35672,5945,0.008,Stripe Checkout,444657,https://cashflowing.app/en/sites/blockgpt.ai
+249,2210,whif.io,Whif,Chatbots & companions,35269,5878,-0.651,Stripe Checkout,22426,https://cashflowing.app/en/sites/whif.io
+250,2222,jobhire.ai,JobHire.AI,Productivity & meetings,34858,5810,,Stripe Checkout,143042,https://cashflowing.app/en/sites/jobhire.ai
+251,2242,topkey.io,Topkey,Professional & business,34379,5730,,Stripe Checkout,,https://cashflowing.app/en/sites/topkey.io
+252,2243,runware.ai,Runware,Model APIs & inference,34364,5727,,Stripe Checkout,135785,https://cashflowing.app/en/sites/runware.ai
+253,2250,meganova.ai,MegaNova,Agents & automation,34191,5699,0.25,Stripe Checkout,,https://cashflowing.app/en/sites/meganova.ai
+254,2261,monid.ai,Monid,Agents & automation,33896,5649,,Stripe Checkout,,https://cashflowing.app/en/sites/monid.ai
+255,2268,infiniteslop.ai,Infinite Slop,Video & image generation,33773,5629,,Stripe Payment Links,186567,https://cashflowing.app/en/sites/infiniteslop.ai
+256,2269,segmind.com,Segmind,Model APIs & inference,33760,5627,0.153,Stripe Checkout,232876,https://cashflowing.app/en/sites/segmind.com
+257,2287,readdy.ai,Readdy,Coding agents & app builders,33073,5512,-0.67,Stripe Checkout,86802,https://cashflowing.app/en/sites/readdy.ai
+258,2288,pixelbunny.ai,PixelBunny,Video & image generation,32971,5495,-1,Stripe Checkout,339140,https://cashflowing.app/en/sites/pixelbunny.ai
+259,2298,novita.ai,Novita AI,Model APIs & inference,32809,5468,,Stripe Checkout,135747,https://cashflowing.app/en/sites/novita.ai
+260,2310,piapi.ai,PiAPI,Model APIs & inference,32339,5390,-1,Stripe Checkout,335002,https://cashflowing.app/en/sites/piapi.ai
+261,2312,autoclips.app,AutoClips,Video & image generation,32316,5386,-1,Stripe Checkout,,https://cashflowing.app/en/sites/autoclips.app
+262,2322,deepdreamgenerator.com,Deep Dream Generator,Video & image generation,32143,5357,-1,Stripe Checkout,101051,https://cashflowing.app/en/sites/deepdreamgenerator.com
+263,2332,beeble.ai,Beeble,Video & image generation,31938,5323,0.931,Stripe Checkout,,https://cashflowing.app/en/sites/beeble.ai
+264,2353,tabstory.net,TabStory,Video & image generation,31304,5217,,Stripe Checkout,605873,https://cashflowing.app/en/sites/tabstory.net
+265,2355,aihubmix.com,AiHubMix,Model APIs & inference,31265,5211,1.727,Stripe Checkout,,https://cashflowing.app/en/sites/aihubmix.com
+266,2359,jellypod.com,Jellypod,"Voice, music & audio",31176,5196,,Stripe Checkout,,https://cashflowing.app/en/sites/jellypod.com
+267,2366,factory.ai,Factory,Coding agents & app builders,31100,5183,-1,Stripe Checkout,,https://cashflowing.app/en/sites/factory.ai
+268,2370,creatok.ai,CreaTok,Video & image generation,30935,5156,-0.751,Stripe Checkout,154922,https://cashflowing.app/en/sites/creatok.ai
+269,2379,neuralframes.com,Neural Frames,Video & image generation,30669,5112,,Stripe Checkout,81170,https://cashflowing.app/en/sites/neuralframes.com
+270,2381,nexusclips.com,NexusClips,Video & image generation,30661,5110,0.313,Stripe Payment Links,153409,https://cashflowing.app/en/sites/nexusclips.com
+271,2393,rpbuddy.ai,RPBuddy,Chatbots & companions,30280,5047,,Stripe Checkout,885821,https://cashflowing.app/en/sites/rpbuddy.ai
+272,2402,nanobanana.io,Nano Banana,Video & image generation,30097,5016,2.763,Dodo Payments,50512,https://cashflowing.app/en/sites/nanobanana.io
+273,2414,huewrite.com,Hue Write,"Writing, detection & translation",29786,4964,-0.563,Polar,489327,https://cashflowing.app/en/sites/huewrite.com
+274,2415,strix.ai,Strix,Agents & automation,29566,4928,5.629,Polar,,https://cashflowing.app/en/sites/strix.ai
+275,2418,kleo.so,Kleo,"Marketing, ads & SEO",29511,4919,-0.387,Polar,378308,https://cashflowing.app/en/sites/kleo.so
+276,2419,medeo.app,Medeo,Video & image generation,29465,4911,-1,Stripe Checkout,341027,https://cashflowing.app/en/sites/medeo.app
+277,2436,photoai.com,Photo AI,Video & image generation,28994,4832,-0.834,Stripe Payment Links,213142,https://cashflowing.app/en/sites/photoai.com
+278,2445,socialsight.ai,SocialSight,Video & image generation,28687,4781,-0.718,Stripe Checkout,92718,https://cashflowing.app/en/sites/socialsight.ai
+279,2451,usevyra.com,Vyra,Video & image generation,28594,4766,,Stripe Checkout,,https://cashflowing.app/en/sites/usevyra.com
+280,2453,aifiesta.ai,AI Fiesta,Chatbots & companions,28520,4753,0.003,Stripe Payment Links,64080,https://cashflowing.app/en/sites/aifiesta.ai
+281,2455,sousaku.ai,Sousaku AI,Video & image generation,28470,4745,,Stripe Checkout,176981,https://cashflowing.app/en/sites/sousaku.ai
+282,2460,kindroid.ai,Kindroid,Chatbots & companions,28390,4732,-1,Stripe Checkout,16863,https://cashflowing.app/en/sites/kindroid.ai
+283,2465,autoshorts.ai,AutoShorts,Video & image generation,28172,4695,-0.273,Stripe Checkout,150676,https://cashflowing.app/en/sites/autoshorts.ai
+284,2469,ampere.sh,Ampere,Agents & automation,28099,4683,-1,Stripe Checkout,636034,https://cashflowing.app/en/sites/ampere.sh
+285,2470,autocoder.cc,AutoCoder,Coding agents & app builders,28080,4680,,Stripe Checkout,656960,https://cashflowing.app/en/sites/autocoder.cc
+286,2475,vidau.ai,Vidau,Video & image generation,27950,4658,,Stripe Checkout,178785,https://cashflowing.app/en/sites/vidau.ai
+287,2493,visualmind.app,VisualMind,Study & education,27697,4616,,PayPal,,https://cashflowing.app/en/sites/visualmind.app
+288,2496,jiekou.ai,Jiekou,Model APIs & inference,27600,4600,-1,Stripe Checkout,920767,https://cashflowing.app/en/sites/jiekou.ai
+289,2512,drama.land,Drama Land,Video & image generation,27298,4550,,Stripe Checkout,1112590,https://cashflowing.app/en/sites/drama.land
+290,2513,mozartai.com,Mozart AI,"Voice, music & audio",27293,4549,,Stripe Checkout,101924,https://cashflowing.app/en/sites/mozartai.com
+291,2524,makefun.ai,MakeFun,Video & image generation,27082,4514,,Stripe Checkout,24877,https://cashflowing.app/en/sites/makefun.ai
+292,2534,dezgo.com,Dezgo,Video & image generation,26847,4475,-1,Stripe Checkout,218796,https://cashflowing.app/en/sites/dezgo.com
+293,2547,gomotionai.com,GoMotion,Video & image generation,26409,4402,,Stripe Checkout,567041,https://cashflowing.app/en/sites/gomotionai.com
+294,2560,digitalmaker.ai,Digital Maker,Video & image generation,26192,4365,-0.278,Stripe Checkout,333682,https://cashflowing.app/en/sites/digitalmaker.ai
+295,2561,taplio.com,Taplio,"Writing, detection & translation",26153,4359,-1,Stripe Checkout,,https://cashflowing.app/en/sites/taplio.com
+296,2573,claid.ai,Claid.ai,Video & image generation,25856,4309,-1,Stripe Checkout,172660,https://cashflowing.app/en/sites/claid.ai
+297,2574,stickerfaster.com,StickerFaster,Video & image generation,25809,4302,,Stripe Checkout,1440376,https://cashflowing.app/en/sites/stickerfaster.com
+298,2586,youart.ai,YouArt,Video & image generation,25583,4264,-1,Stripe Checkout,232912,https://cashflowing.app/en/sites/youart.ai
+299,2590,ofox.ai,Ofox,Model APIs & inference,25527,4255,-1,Stripe Checkout,,https://cashflowing.app/en/sites/ofox.ai
+300,2596,noiz.ai,Noiz,"Voice, music & audio",25425,4238,-1,Stripe Checkout,63484,https://cashflowing.app/en/sites/noiz.ai
+301,2607,lockedinai.com,LockedIn AI,Professional & business,25313,4219,-0.01,Stripe Checkout,,https://cashflowing.app/en/sites/lockedinai.com
+302,2630,uncensored.ai,Uncensored AI,Chatbots & companions,24981,4164,,Stripe Checkout,31056,https://cashflowing.app/en/sites/uncensored.ai
+303,2633,netpilot.io,NetPilot,Agents & automation,24904,4151,,Stripe Checkout,,https://cashflowing.app/en/sites/netpilot.io
+304,2640,thenewblack.ai,The New Black AI,Video & image generation,24797,4133,0.038,Stripe Checkout,175338,https://cashflowing.app/en/sites/thenewblack.ai
+305,2641,vid.ai,Vid.ai,Video & image generation,24796,4133,-1,Stripe Payment Links,244028,https://cashflowing.app/en/sites/vid.ai
+306,2657,sollo.ai,Sollo,Agents & automation,24647,4108,,Stripe Checkout,351591,https://cashflowing.app/en/sites/sollo.ai
+307,2659,open-design.ai,OpenDesign,Coding agents & app builders,24574,4096,,Stripe Checkout,81475,https://cashflowing.app/en/sites/open-design.ai
+308,2693,wizstar.com,Wizstar,Video & image generation,24079,4013,,Stripe Checkout,183408,https://cashflowing.app/en/sites/wizstar.com
+309,2704,aisummarizer.ai,AISummarizer,"Writing, detection & translation",23910,3985,,Stripe Checkout,11123520,https://cashflowing.app/en/sites/aisummarizer.ai
+310,2709,softgen.ai,Softgen,Coding agents & app builders,23814,3969,-1,Stripe Checkout,797811,https://cashflowing.app/en/sites/softgen.ai
+311,2714,noimosai.com,NoimosAI,"Marketing, ads & SEO",23680,3947,-0.348,Stripe Checkout,,https://cashflowing.app/en/sites/noimosai.com
+312,2722,loova.ai,Loova AI,Video & image generation,23525,3921,-1,Stripe Checkout,139230,https://cashflowing.app/en/sites/loova.ai
+313,2730,ugcroster.com,Roster,"Marketing, ads & SEO",23420,3903,0.374,Stripe Checkout,172493,https://cashflowing.app/en/sites/ugcroster.com
+314,2746,triplewhale.com,Triple Whale,Search & data,23247,3875,,Shopify Checkout,,https://cashflowing.app/en/sites/triplewhale.com
+315,2753,zenmux.ai,ZenMux,Model APIs & inference,23129,3855,-1,Stripe Checkout,91414,https://cashflowing.app/en/sites/zenmux.ai
+316,2773,crof.ai,Crof,Model APIs & inference,22873,3812,-0.943,Polar,1275904,https://cashflowing.app/en/sites/crof.ai
+317,2789,tarotap.com,Tarotap,Lifestyle & wellbeing,22570,3762,-1,Stripe Checkout,35621,https://cashflowing.app/en/sites/tarotap.com
+318,2798,async.com,Async,Video & image generation,22350,3725,-1,Stripe Checkout,216100,https://cashflowing.app/en/sites/async.com
+319,2809,supavoxel.com,SupaVoxel,3D generation,22154,3692,,Stripe Checkout,181321,https://cashflowing.app/en/sites/supavoxel.com
+320,2810,socialfinder.ai,SocialFinder.ai,Search & data,22126,3688,-1,Stripe Checkout,202503,https://cashflowing.app/en/sites/socialfinder.ai
+321,2818,aicut.pro,Aicut,Video & image generation,22065,3678,-1,Stripe Checkout,403569,https://cashflowing.app/en/sites/aicut.pro
+322,2823,arvow.com,Arvow,"Marketing, ads & SEO",21996,3666,-1,Stripe Checkout,,https://cashflowing.app/en/sites/arvow.com
+323,2837,promptwise.com,PromptWise,Video & image generation,21809,3635,,Stripe Checkout,,https://cashflowing.app/en/sites/promptwise.com
+324,2844,viggle.ai,Viggle,Video & image generation,21684,3614,-1,Stripe Checkout,15003,https://cashflowing.app/en/sites/viggle.ai
+325,2851,civitai.red,Civitai,Video & image generation,21615,3603,,Gumroad,1169,https://cashflowing.app/en/sites/civitai.red
+326,2873,deepinfra.com,DeepInfra,Model APIs & inference,21263,3544,,Stripe Checkout,84213,https://cashflowing.app/en/sites/deepinfra.com
+327,2886,tensorpix.ai,TensorPix,Video & image generation,21130,3522,-0.336,Stripe Checkout,,https://cashflowing.app/en/sites/tensorpix.ai
+328,2888,prelulu.ai,Prelulu,Chatbots & companions,21108,3518,,Stripe Checkout,865117,https://cashflowing.app/en/sites/prelulu.ai
+329,2894,ai-ark.com,AI Ark,Search & data,21061,3510,,Stripe Checkout,,https://cashflowing.app/en/sites/ai-ark.com
+330,2928,ui.sh,ui.sh,Coding agents & app builders,20652,3442,-1,Stripe Checkout,694037,https://cashflowing.app/en/sites/ui.sh
+331,2932,larven.ai,Larven,"Marketing, ads & SEO",20548,3425,,Stripe Checkout,444373,https://cashflowing.app/en/sites/larven.ai
+332,2936,mokzu.com,Mokzu,Video & image generation,20505,3418,-1,Stripe Payment Links,12836848,https://cashflowing.app/en/sites/mokzu.com
+333,2973,vibiz.ai,Vibiz,"Marketing, ads & SEO",19981,3330,-1,Stripe Checkout,426008,https://cashflowing.app/en/sites/vibiz.ai
+334,2993,ocoya.com,Ocoya,"Marketing, ads & SEO",19737,3290,0.364,Stripe Checkout,,https://cashflowing.app/en/sites/ocoya.com
+335,3004,creen.ai,Creen AI,Video & image generation,19641,3274,,Stripe Checkout,24588,https://cashflowing.app/en/sites/creen.ai
+336,3005,interiorai.com,Interior AI,Video & image generation,19614,3269,-1,Stripe Payment Links,534035,https://cashflowing.app/en/sites/interiorai.com
+337,3016,tomo.ai,Tomo,Agents & automation,19492,3249,-1,Stripe Checkout,316134,https://cashflowing.app/en/sites/tomo.ai
+338,3051,betheauthor.com,BeTheAuthor,"Writing, detection & translation",19130,3188,,Stripe Checkout,909785,https://cashflowing.app/en/sites/betheauthor.com
+339,3056,writewithspiral.com,Spiral,"Writing, detection & translation",19059,3177,,Stripe Checkout,,https://cashflowing.app/en/sites/writewithspiral.com
+340,3058,versio.com,Versio,Chatbots & companions,19046,3174,,Stripe Checkout,2835859,https://cashflowing.app/en/sites/versio.com
+341,3061,rosebud.ai,Rosebud AI,Coding agents & app builders,19008,3168,-1,Stripe Checkout,71775,https://cashflowing.app/en/sites/rosebud.ai
+342,3068,blink.new,Blink,Coding agents & app builders,18934,3156,-1,Stripe Checkout,68507,https://cashflowing.app/en/sites/blink.new
+343,3099,native.no,Native,"Marketing, ads & SEO",18580,3097,,Stripe Checkout,,https://cashflowing.app/en/sites/native.no
+344,3104,heyrudy.ai,Rudy,Chatbots & companions,18539,3090,-1,Stripe Checkout,,https://cashflowing.app/en/sites/heyrudy.ai
+345,3106,seo.ai,SEO.AI,"Marketing, ads & SEO",18518,3086,-1,Stripe Checkout,,https://cashflowing.app/en/sites/seo.ai
+346,3116,figurelabs.ai,FigureLabs,Video & image generation,18439,3073,-1,Stripe Checkout,,https://cashflowing.app/en/sites/figurelabs.ai
+347,3137,imaginetovideo.com,Imagine to Video,Video & image generation,18306,3051,-0.921,Stripe Checkout,1374126,https://cashflowing.app/en/sites/imaginetovideo.com
+348,3142,uxpilot.ai,UX Pilot,Coding agents & app builders,18259,3043,-1,Stripe Checkout,100973,https://cashflowing.app/en/sites/uxpilot.ai
+349,3143,mask.ai,Mask AI,"Writing, detection & translation",18259,3043,,Stripe Checkout,375282,https://cashflowing.app/en/sites/mask.ai
+350,3144,movieflow.ai,MovieFlow,Video & image generation,18257,3043,-1,Stripe Checkout,247307,https://cashflowing.app/en/sites/movieflow.ai
+351,3166,turboscribe.com,TurboScribe,"Voice, music & audio",17945,2991,-1,Stripe Checkout,213824,https://cashflowing.app/en/sites/turboscribe.com
+352,3190,taskmagic.com,TaskMagic,Agents & automation,17728,2955,,Stripe Checkout,,https://cashflowing.app/en/sites/taskmagic.com
+353,3214,ainative.studio,AINative Studio,Model APIs & inference,17566,2928,,Stripe Checkout,475976,https://cashflowing.app/en/sites/ainative.studio
+354,3235,myclaw.ai,MyClaw,Agents & automation,17412,2902,,Stripe Checkout,38467,https://cashflowing.app/en/sites/myclaw.ai
+355,3246,shannon-ai.com,Shannon AI,Chatbots & companions,17342,2890,,Stripe Checkout,105096,https://cashflowing.app/en/sites/shannon-ai.com
+356,3287,korpi.ai,Korpi,Video & image generation,17098,2850,,Stripe Payment Links,261925,https://cashflowing.app/en/sites/korpi.ai
+357,3289,musicgpt.com,MusicGPT,"Voice, music & audio",17090,2848,-1,Stripe Checkout,24066,https://cashflowing.app/en/sites/musicgpt.com
+358,3308,chatbase.co,Chatbase,Agents & automation,16900,2817,0.837,Stripe Checkout,99316,https://cashflowing.app/en/sites/chatbase.co
+359,3326,accio.com,Accio Work,Agents & automation,16758,2793,-1,Stripe Checkout,25373,https://cashflowing.app/en/sites/accio.com
+360,3328,venice.ai,Venice,Chatbots & companions,16724,2787,,Stripe Checkout,1875,https://cashflowing.app/en/sites/venice.ai
+361,3333,openmov.ai,OpenMov,Video & image generation,16690,2782,,Stripe Checkout,71914,https://cashflowing.app/en/sites/openmov.ai
+362,3344,packyapi.ai,PackyAPI,Model APIs & inference,16530,2755,,Stripe Checkout,171677,https://cashflowing.app/en/sites/packyapi.ai
+363,3373,hackerai.co,HackerAI,Agents & automation,16268,2711,,Stripe Checkout,48723,https://cashflowing.app/en/sites/hackerai.co
+364,3386,usecutai.com,CutAI,Video & image generation,16174,2696,,Stripe Checkout,1582213,https://cashflowing.app/en/sites/usecutai.com
+365,3418,heyparker.ai,Parker,"Marketing, ads & SEO",15893,2649,,Stripe Checkout,,https://cashflowing.app/en/sites/heyparker.ai
+366,3430,mistral.ai,Mistral AI,Model APIs & inference,15786,2631,,Stripe Checkout,,https://cashflowing.app/en/sites/mistral.ai
+367,3433,cinemaflow.ai,CinemaFlow,Video & image generation,15745,2624,-0.912,Stripe Payment Links,,https://cashflowing.app/en/sites/cinemaflow.ai
+368,3451,pipeboard.co,Pipeboard,"Marketing, ads & SEO",15560,2593,-1,Stripe Checkout,343909,https://cashflowing.app/en/sites/pipeboard.co
+369,3464,teachclub.com,TeachClub,Study & education,15410,2568,,Stripe Payment Links,,https://cashflowing.app/en/sites/teachclub.com
+370,3484,unscreen.pro,Unscreen Pro,Video & image generation,15126,2521,,Stripe Checkout,311171,https://cashflowing.app/en/sites/unscreen.pro
+371,3487,myspicyvanilla.com,My Spicy Vanilla,"Writing, detection & translation",15100,2517,,Stripe Checkout,34698,https://cashflowing.app/en/sites/myspicyvanilla.com
+372,3489,instant.so,Instant,Coding agents & app builders,15078,2513,,Stripe Checkout,,https://cashflowing.app/en/sites/instant.so
+373,3520,flyne.ai,Flyne AI,Video & image generation,14788,2465,-1,Stripe Checkout,128890,https://cashflowing.app/en/sites/flyne.ai
+374,3523,picsetai.com,Picset,Video & image generation,14748,2458,-1,Stripe Checkout,2146862,https://cashflowing.app/en/sites/picsetai.com
+375,3538,umanwrite.com,UmanWrite,"Writing, detection & translation",14622,2437,-1,Stripe Checkout,3130290,https://cashflowing.app/en/sites/umanwrite.com
+376,3541,riff.pics,Riff,Video & image generation,14567,2428,,Stripe Checkout,1062902,https://cashflowing.app/en/sites/riff.pics
+377,3547,davinci.ai,DaVinci AI,Video & image generation,14509,2418,-1,Stripe Checkout,8348,https://cashflowing.app/en/sites/davinci.ai
+378,3558,omnicreator.net,Omni Creator,Video & image generation,14369,2395,-1,Stripe Checkout,199927,https://cashflowing.app/en/sites/omnicreator.net
+379,3576,ulio.ai,Ulio,Agents & automation,14235,2373,-1,Stripe Checkout,1592616,https://cashflowing.app/en/sites/ulio.ai
+380,3581,desktopcommander.app,Desktop Commander,Agents & automation,14180,2363,,Stripe Checkout,,https://cashflowing.app/en/sites/desktopcommander.app
+381,3584,youlearn.ai,YouLearn AI,Study & education,14171,2362,,Stripe Checkout,,https://cashflowing.app/en/sites/youlearn.ai
+382,3592,fplcopilot.com,FPL Copilot,Lifestyle & wellbeing,14053,2342,,Stripe Checkout,141462,https://cashflowing.app/en/sites/fplcopilot.com
+383,3596,chalkie.ai,Chalkie,Study & education,14032,2339,,Stripe Checkout,,https://cashflowing.app/en/sites/chalkie.ai
+384,3599,nemovideo.com,NemoVideo,Video & image generation,14021,2337,-1,Stripe Checkout,244191,https://cashflowing.app/en/sites/nemovideo.com
+385,3611,swipestory.click,SwipeStory,Video & image generation,13914,2319,-1,Stripe Checkout,1601552,https://cashflowing.app/en/sites/swipestory.click
+386,3623,modelflare.dev,Modelflare,Model APIs & inference,13825,2304,,Stripe Checkout,290895,https://cashflowing.app/en/sites/modelflare.dev
+387,3629,seeles.ai,Seele AI,Coding agents & app builders,13785,2298,,Stripe Checkout,160669,https://cashflowing.app/en/sites/seeles.ai
+388,3634,okara.ai,Okara,"Marketing, ads & SEO",13764,2294,-0.293,Stripe Checkout,214862,https://cashflowing.app/en/sites/okara.ai
+389,3640,yeri.ai,Yeri,Video & image generation,13703,2284,-0.52,Creem,89416,https://cashflowing.app/en/sites/yeri.ai
+390,3642,seevio.ai,Seevio AI,Video & image generation,13699,2283,,Stripe Checkout,85769,https://cashflowing.app/en/sites/seevio.ai
+391,3644,moclaw.ai,Zentor,Agents & automation,13692,2282,-1,Stripe Checkout,491523,https://cashflowing.app/en/sites/moclaw.ai
+392,3656,dynal.ai,Dynal,"Marketing, ads & SEO",13601,2267,-0.206,Stripe Checkout,,https://cashflowing.app/en/sites/dynal.ai
+393,3689,finalscanpro.com,FinalScanPro,"Writing, detection & translation",13316,2219,-1,Stripe Payment Links,826615,https://cashflowing.app/en/sites/finalscanpro.com
+394,3729,vixal.app,Vixal,Video & image generation,12903,2151,,Stripe Checkout,372137,https://cashflowing.app/en/sites/vixal.app
+395,3741,aura.build,Aura,Coding agents & app builders,12818,2136,-1,Stripe Checkout,148012,https://cashflowing.app/en/sites/aura.build
+396,3745,imagera.ai,Imagera AI,Video & image generation,12785,2131,-1,Stripe Checkout,365619,https://cashflowing.app/en/sites/imagera.ai
+397,3755,tunee.ai,Tunee,"Voice, music & audio",12716,2119,-1,Stripe Checkout,86006,https://cashflowing.app/en/sites/tunee.ai
+398,3771,galaxy.ai,GalaxyAI Inc.,Agents & automation,12508,2085,-1,Stripe Checkout,549368,https://cashflowing.app/en/sites/galaxy.ai
+399,3775,capafy.ai,Capafy AI,Agents & automation,12488,2081,,Stripe Checkout,81492,https://cashflowing.app/en/sites/capafy.ai
+400,3784,reve.com,Reve,Video & image generation,12431,2072,-1,Stripe Checkout,,https://cashflowing.app/en/sites/reve.com
+401,3820,trushot.app,TruShot,Video & image generation,12203,2034,,Stripe Checkout,902464,https://cashflowing.app/en/sites/trushot.app
+402,3835,xoul.ai,Xoul,Chatbots & companions,12137,2023,,Stripe Checkout,106412,https://cashflowing.app/en/sites/xoul.ai
+403,3842,useapi.net,UseAPI,Model APIs & inference,12092,2015,1.189,Stripe Payment Links,977243,https://cashflowing.app/en/sites/useapi.net
+404,3849,thetawise.ai,ThetaWise,Study & education,12029,2005,-1,Stripe Checkout,124176,https://cashflowing.app/en/sites/thetawise.ai
+405,3865,trellus.ai,Trellus,Agents & automation,11882,1980,-0.346,Stripe Payment Links,219474,https://cashflowing.app/en/sites/trellus.ai
+406,3875,haramblur.com,HaramBlur,Lifestyle & wellbeing,11780,1963,-0.972,Polar,423959,https://cashflowing.app/en/sites/haramblur.com
+407,3885,t3.chat,T3 Chat,Chatbots & companions,11705,1951,-1,Stripe Checkout,161587,https://cashflowing.app/en/sites/t3.chat
+408,3890,rask.ai,Rask AI,"Voice, music & audio",11676,1946,-1,Stripe Checkout,,https://cashflowing.app/en/sites/rask.ai
+409,3897,getadly.com,Adly,"Marketing, ads & SEO",11643,1941,-1,Stripe Checkout,677366,https://cashflowing.app/en/sites/getadly.com
+410,3911,decai.ai,DecAI,Video & image generation,11555,1926,,Stripe Checkout,538809,https://cashflowing.app/en/sites/decai.ai
+411,3931,galilai.com.br,GalilAI,"Marketing, ads & SEO",11417,1903,-1,Stripe Checkout,862344,https://cashflowing.app/en/sites/galilai.com.br
+412,3953,sososoai.xyz,SoSoSo AI,Video & image generation,11337,1890,,Dodo Payments,2264908,https://cashflowing.app/en/sites/sososoai.xyz
+413,3954,simular.ai,Simular,Agents & automation,11328,1888,-1,Stripe Checkout,,https://cashflowing.app/en/sites/simular.ai
+414,3958,getpoppy.ai,Poppy AI,"Marketing, ads & SEO",11279,1880,,Stripe Checkout,140380,https://cashflowing.app/en/sites/getpoppy.ai
+415,3975,ryne.ai,Ryne AI,"Writing, detection & translation",11156,1859,-1,Stripe Checkout,192066,https://cashflowing.app/en/sites/ryne.ai
+416,3981,vidmuse.ai,VidMuse,Video & image generation,11122,1854,-1,Stripe Checkout,71163,https://cashflowing.app/en/sites/vidmuse.ai
+417,3986,videoideas.ai,VideoIdeas Studio,Video & image generation,11092,1849,-1,Stripe Checkout,1677645,https://cashflowing.app/en/sites/videoideas.ai
+418,3987,yurp.ai,Yurp,Professional & business,11091,1849,-1,Stripe Checkout,4807805,https://cashflowing.app/en/sites/yurp.ai
+419,4002,neuralwatt.com,Neuralwatt,Model APIs & inference,10989,1832,,Stripe Checkout,,https://cashflowing.app/en/sites/neuralwatt.com
+420,4003,shortmake.com,ShortMake,Video & image generation,10972,1829,-1,Stripe Checkout,,https://cashflowing.app/en/sites/shortmake.com
+421,4008,autosprite.io,AutoSprite,Video & image generation,10941,1824,,Stripe Checkout,287805,https://cashflowing.app/en/sites/autosprite.io
+422,4023,stansa.ai,Stansa,Chatbots & companions,10850,1808,-1,Stripe Checkout,244147,https://cashflowing.app/en/sites/stansa.ai
+423,4024,admanage.ai,AdManage,"Marketing, ads & SEO",10838,1806,-1,Stripe Checkout,238504,https://cashflowing.app/en/sites/admanage.ai
+424,4029,virtsona.ai,Virtsona,"Marketing, ads & SEO",10778,1796,,Stripe Checkout,,https://cashflowing.app/en/sites/virtsona.ai
+425,4054,aifaceswap.io,AI Face Swap,Video & image generation,10615,1769,,Stripe Checkout,19308,https://cashflowing.app/en/sites/aifaceswap.io
+426,4068,chatseo.app,ChatSEO,"Marketing, ads & SEO",10510,1752,,Stripe Checkout,443153,https://cashflowing.app/en/sites/chatseo.app
+427,4069,indicia.app,Indicia,Search & data,10510,1752,,Square,599575,https://cashflowing.app/en/sites/indicia.app
+428,4086,vocalremover.com,Vocal Remover,"Voice, music & audio",10416,1736,,Mollie,161595,https://cashflowing.app/en/sites/vocalremover.com
+429,4090,khuiai.com,Khui AI,Chatbots & companions,10384,1731,-1,Stripe Checkout,47198,https://cashflowing.app/en/sites/khuiai.com
+430,4100,freedomgpt.com,FreedomGPT,Chatbots & companions,10311,1719,,Stripe Checkout,,https://cashflowing.app/en/sites/freedomgpt.com
+431,4133,brainrot.mov,Brainrot.mov,Video & image generation,10132,1689,-1,Stripe Checkout,642318,https://cashflowing.app/en/sites/brainrot.mov
+432,4162,owll.ai,Owll,Productivity & meetings,9974,1662,,Stripe Checkout,348019,https://cashflowing.app/en/sites/owll.ai
+433,4165,neuralanalog.com,Neural Analog,"Voice, music & audio",9945,1658,,Stripe Checkout,207333,https://cashflowing.app/en/sites/neuralanalog.com
+434,4167,redrob.ai,Redrob,Professional & business,9928,1655,,Stripe Checkout,504371,https://cashflowing.app/en/sites/redrob.ai
+435,4177,atypica.ai,atypica.AI,Professional & business,9848,1641,-1,Stripe Checkout,1101746,https://cashflowing.app/en/sites/atypica.ai
+436,4179,juztina.ai,Juztina,Professional & business,9831,1639,-1,Stripe Checkout,159211,https://cashflowing.app/en/sites/juztina.ai
+437,4180,nanocorp.so,NanoCorp,Agents & automation,9804,1634,-1,Stripe Checkout,,https://cashflowing.app/en/sites/nanocorp.so
+438,4187,trenz.ai,Trenz,"Marketing, ads & SEO",9772,1629,-1,Stripe Checkout,1465352,https://cashflowing.app/en/sites/trenz.ai
+439,4208,retrodiffusion.ai,Retro Diffusion,Video & image generation,9631,1605,,Stripe Checkout,265091,https://cashflowing.app/en/sites/retrodiffusion.ai
+440,4209,dirtybunny.ai,Dirtybunny,Video & image generation,9615,1603,,Stripe Checkout,624455,https://cashflowing.app/en/sites/dirtybunny.ai
+441,4221,hoshi-aifriends.com,Hoshi AI Friends,Chatbots & companions,9572,1595,,Stripe Payment Links,604690,https://cashflowing.app/en/sites/hoshi-aifriends.com
+442,4225,julius.ai,Julius,Search & data,9546,1591,-1,Stripe Checkout,68339,https://cashflowing.app/en/sites/julius.ai
+443,4227,innerbloomai.com,InnerBloom AI,"Voice, music & audio",9542,1590,,Dodo Payments,369576,https://cashflowing.app/en/sites/innerbloomai.com
+444,4229,vizard.ai,Vizard,Video & image generation,9530,1588,-1,Stripe Checkout,,https://cashflowing.app/en/sites/vizard.ai
+445,4230,moonlane.art,MoonLane,Video & image generation,9516,1586,,Dodo Payments,289588,https://cashflowing.app/en/sites/moonlane.art
+446,4248,knowt.com,Knowt,Study & education,9401,1567,-1,Stripe Checkout,13565,https://cashflowing.app/en/sites/knowt.com
+447,4269,browser-use.com,Browser Use,Agents & automation,9286,1548,,Stripe Checkout,70807,https://cashflowing.app/en/sites/browser-use.com
+448,4270,trymusicflow.com,MusicFlow,"Voice, music & audio",9282,1547,-1,Stripe Payment Links,,https://cashflowing.app/en/sites/trymusicflow.com
+449,4290,brandwise.ai,Brandwise,Agents & automation,9140,1523,,Stripe Checkout,,https://cashflowing.app/en/sites/brandwise.ai
+450,4302,friend.com,Friend,Chatbots & companions,9099,1517,-1,Stripe Payment Links,391832,https://cashflowing.app/en/sites/friend.com
+451,4309,keyframe.art,Keyframe,Video & image generation,9074,1512,,Dodo Payments,,https://cashflowing.app/en/sites/keyframe.art
+452,4327,readomni.com,OmniTranslate,"Writing, detection & translation",8959,1493,-0.973,Lemon Squeezy,,https://cashflowing.app/en/sites/readomni.com
+453,4339,convocore.ai,Convocore,Agents & automation,8876,1479,,Stripe Checkout,635764,https://cashflowing.app/en/sites/convocore.ai
+454,4363,synthesys.io,Synthesys,Video & image generation,8740,1457,-0.754,Stripe Payment Links,423365,https://cashflowing.app/en/sites/synthesys.io
+455,4365,anijam.ai,Anijam,Video & image generation,8738,1456,-1,Stripe Checkout,,https://cashflowing.app/en/sites/anijam.ai
+456,4376,huggingface.co,Hugging Face,Model APIs & inference,8640,1440,-0.885,Stripe Payment Links,1237,https://cashflowing.app/en/sites/huggingface.co
+457,4386,musicdonna.com,Donna,"Voice, music & audio",8566,1428,,Stripe Checkout,246139,https://cashflowing.app/en/sites/musicdonna.com
+458,4388,vivideo.ai,Vivideo,Video & image generation,8555,1426,-1,Stripe Checkout,,https://cashflowing.app/en/sites/vivideo.ai
+459,4393,komikoai.com,KomikoAI,Video & image generation,8543,1424,-1,Stripe Payment Links,492425,https://cashflowing.app/en/sites/komikoai.com
+460,4396,famespeak.online,FameSpeak,"Voice, music & audio",8531,1422,,Dodo Payments,697386,https://cashflowing.app/en/sites/famespeak.online
+461,4404,instagem.ai,InstaGem.ai,"Marketing, ads & SEO",8475,1413,-1,Stripe Checkout,4783706,https://cashflowing.app/en/sites/instagem.ai
+462,4409,getjuno.com,Juno,Agents & automation,8451,1409,,Stripe Checkout,,https://cashflowing.app/en/sites/getjuno.com
+463,4410,atlabs.ai,Atlabs,Video & image generation,8439,1407,,Dodo Payments,,https://cashflowing.app/en/sites/atlabs.ai
+464,4412,seedance2ai.io,Seedance 2.0,Video & image generation,8436,1406,-1,Stripe Checkout,121762,https://cashflowing.app/en/sites/seedance2ai.io
+465,4420,themaestri.app,Maestri,Coding agents & app builders,8382,1397,,Stripe Payment Links,766039,https://cashflowing.app/en/sites/themaestri.app
+466,4452,lahajati.ai,Lahajati,"Voice, music & audio",8234,1372,,Stripe Checkout,184293,https://cashflowing.app/en/sites/lahajati.ai
+467,4453,aimusiclab.co,AI Music Lab,"Voice, music & audio",8234,1372,-1,Stripe Checkout,1257919,https://cashflowing.app/en/sites/aimusiclab.co
+468,4454,blackhateditors.com,Black Hat Editors,Video & image generation,8230,1372,,Stripe Payment Links,,https://cashflowing.app/en/sites/blackhateditors.com
+469,4470,bladerpg.com,刀鋒 RPG,Chatbots & companions,8173,1362,,Stripe Checkout,,https://cashflowing.app/en/sites/bladerpg.com
+470,4493,riverflow.ai,Riverflow,Video & image generation,8105,1351,,Stripe Checkout,269406,https://cashflowing.app/en/sites/riverflow.ai
+471,4496,whacka.app,Whacka,Coding agents & app builders,8100,1350,,Stripe Checkout,117204,https://cashflowing.app/en/sites/whacka.app
+472,4497,upsampler.com,Upsampler,Video & image generation,8099,1350,-1,Stripe Checkout,115468,https://cashflowing.app/en/sites/upsampler.com
+473,4502,screenpipe.com,Screenpipe,Productivity & meetings,8084,1347,,Stripe Checkout,565883,https://cashflowing.app/en/sites/screenpipe.com
+474,4508,darkgpt.one,DarkGPT,Chatbots & companions,8065,1344,,Stripe Payment Links,950246,https://cashflowing.app/en/sites/darkgpt.one
+475,4523,tokenharbor.ai,Token Harbor,Model APIs & inference,7988,1331,,Stripe Checkout,69666,https://cashflowing.app/en/sites/tokenharbor.ai
+476,4534,bastiongpt.com,BastionGPT,Professional & business,7911,1319,0.358,Stripe Payment Links,334528,https://cashflowing.app/en/sites/bastiongpt.com
+477,4550,lmstudio.ai,lmstudio.ai,Model APIs & inference,7870,1312,,Stripe Checkout,24431,https://cashflowing.app/en/sites/lmstudio.ai
+478,4566,youtube-transcript.ai,YouTube Transcript AI,"Writing, detection & translation",7788,1298,,Stripe Checkout,105391,https://cashflowing.app/en/sites/youtube-transcript.ai
+479,4567,lipsync.video,Lipsync.video,Video & image generation,7787,1298,-1,Stripe Checkout,142302,https://cashflowing.app/en/sites/lipsync.video
+480,4579,ai-novel.com,AI Novelist,"Writing, detection & translation",7735,1289,,Stripe Checkout,64694,https://cashflowing.app/en/sites/ai-novel.com
+481,4581,wpvibe.ai,WPVibe,Agents & automation,7733,1289,,Stripe Checkout,,https://cashflowing.app/en/sites/wpvibe.ai
+482,4583,visionstory.ai,VisionStory,Video & image generation,7720,1287,,Stripe Checkout,,https://cashflowing.app/en/sites/visionstory.ai
+483,4596,darijat.com,داريجات TTS,"Voice, music & audio",7691,1282,-1,Stripe Checkout,,https://cashflowing.app/en/sites/darijat.com
+484,4599,morphic.com,Morphic,Video & image generation,7681,1280,,Stripe Checkout,,https://cashflowing.app/en/sites/morphic.com
+485,4611,soldy.ai,Soldy,"Marketing, ads & SEO",7650,1275,,Stripe Checkout,2559647,https://cashflowing.app/en/sites/soldy.ai
+486,4613,lipdub.ai,LipDub,Video & image generation,7648,1275,-1,Stripe Checkout,,https://cashflowing.app/en/sites/lipdub.ai
+487,4618,gptforwork.com,Autosheet,Productivity & meetings,7637,1273,-1,Stripe Checkout,,https://cashflowing.app/en/sites/gptforwork.com
+488,4626,tryinfer.com,Infer,Model APIs & inference,7617,1270,,Stripe Checkout,890230,https://cashflowing.app/en/sites/tryinfer.com
+489,4631,melodicpal.ai,MelodicPal,"Voice, music & audio",7591,1265,,Stripe Checkout,761918,https://cashflowing.app/en/sites/melodicpal.ai
+490,4647,inference.net,Inference.net,Model APIs & inference,7519,1253,,Stripe Checkout,341548,https://cashflowing.app/en/sites/inference.net
+491,4652,aiberm.com,Aiberm,Model APIs & inference,7496,1249,-1,Stripe Checkout,1114467,https://cashflowing.app/en/sites/aiberm.com
+492,4659,vugolaai.com,Vugola,Video & image generation,7475,1246,,Stripe Checkout,327388,https://cashflowing.app/en/sites/vugolaai.com
+493,4665,racecut.app,RaceCut,Video & image generation,7450,1242,,Stripe Checkout,821240,https://cashflowing.app/en/sites/racecut.app
+494,4683,rendair.ai,Rendair AI,Video & image generation,7399,1233,,Stripe Checkout,81372,https://cashflowing.app/en/sites/rendair.ai
+495,4685,seedance.ai,Seedance AI,Video & image generation,7393,1232,,Stripe Checkout,60751,https://cashflowing.app/en/sites/seedance.ai
+496,4705,vquiz.com.br,VQuiz,"Marketing, ads & SEO",7336,1223,,Stripe Checkout,1716911,https://cashflowing.app/en/sites/vquiz.com.br
+497,4737,archsynth.com,ArchSynth,Video & image generation,7215,1203,-0.41,Stripe Payment Links,440923,https://cashflowing.app/en/sites/archsynth.com
+498,4740,grandranker.com,GrandRanker,"Marketing, ads & SEO",7212,1202,,Stripe Checkout,307052,https://cashflowing.app/en/sites/grandranker.com
+499,4750,tryhirly.com,Hirly,Professional & business,7192,1199,,Stripe Checkout,820610,https://cashflowing.app/en/sites/tryhirly.com
+500,4762,chatcut.io,ChatCut,Video & image generation,7148,1191,,Stripe Checkout,,https://cashflowing.app/en/sites/chatcut.io
+501,4767,hotzai.com,HotzAI,Video & image generation,7134,1189,-1,Stripe Checkout,580981,https://cashflowing.app/en/sites/hotzai.com
+502,4770,mimicpc.com,MimicPC,Video & image generation,7128,1188,,Stripe Checkout,,https://cashflowing.app/en/sites/mimicpc.com
+503,4779,cofounder.co,Cofounder,Agents & automation,7087,1181,,Stripe Checkout,,https://cashflowing.app/en/sites/cofounder.co
+504,4784,cvoice.ai,cvoice.ai,"Voice, music & audio",7078,1180,,Stripe Checkout,540422,https://cashflowing.app/en/sites/cvoice.ai
+505,4789,thefacereport.com,The Face Report,Lifestyle & wellbeing,7071,1179,,Stripe Checkout,39481,https://cashflowing.app/en/sites/thefacereport.com
+506,4798,miromind.ai,MiroMind,Agents & automation,7036,1173,-1,Stripe Checkout,,https://cashflowing.app/en/sites/miromind.ai
+507,4816,daytona.io,Daytona,Agents & automation,6958,1160,,Stripe Checkout,,https://cashflowing.app/en/sites/daytona.io
+508,4820,nanobanana.im,Nano Banana,Video & image generation,6945,1158,-1,Stripe Checkout,94706,https://cashflowing.app/en/sites/nanobanana.im
+509,4823,nanobanana.org,Nano Banana,Video & image generation,6935,1156,-1,Stripe Checkout,143413,https://cashflowing.app/en/sites/nanobanana.org
+510,4834,tarteel.ai,Tarteel,Study & education,6889,1148,,Stripe Checkout,74164,https://cashflowing.app/en/sites/tarteel.ai
+511,4835,appcosmosai.com,AppCosmos AI,Chatbots & companions,6887,1148,-1,Stripe Payment Links,824021,https://cashflowing.app/en/sites/appcosmosai.com
+512,4837,apob.ai,APOB AI,Video & image generation,6876,1146,-1,Stripe Checkout,,https://cashflowing.app/en/sites/apob.ai
+513,4840,overchat.ai,Overchat AI,Chatbots & companions,6870,1145,-1,Stripe Checkout,45406,https://cashflowing.app/en/sites/overchat.ai
+514,4849,alttext.ai,AltText.ai,"Marketing, ads & SEO",6863,1144,,Stripe Checkout,472849,https://cashflowing.app/en/sites/alttext.ai
+515,4856,getstarrd.app,Starrd,Video & image generation,6841,1140,,Stripe Checkout,357501,https://cashflowing.app/en/sites/getstarrd.app
+516,4861,reneespace.com,Renée Space,Lifestyle & wellbeing,6830,1138,-1,Stripe Checkout,751108,https://cashflowing.app/en/sites/reneespace.com
+517,4864,creashort.ai,Creashort AI,Video & image generation,6828,1138,,Stripe Checkout,1057584,https://cashflowing.app/en/sites/creashort.ai
+518,4875,router.com,Ramp Router,Model APIs & inference,6798,1133,,Stripe Checkout,,https://cashflowing.app/en/sites/router.com
+519,4887,chatarv.ai,ChatARV,Professional & business,6768,1128,,Stripe Checkout,905576,https://cashflowing.app/en/sites/chatarv.ai
+520,4904,maket.ai,Maket,Video & image generation,6707,1118,-1,Stripe Checkout,,https://cashflowing.app/en/sites/maket.ai
+521,4907,chatfuel.com,Chatfuel,Agents & automation,6703,1117,,Stripe Checkout,,https://cashflowing.app/en/sites/chatfuel.com
+522,4908,happycapy.ai,Happycapy,Agents & automation,6703,1117,-1,Stripe Checkout,230693,https://cashflowing.app/en/sites/happycapy.ai
+523,4922,sahalai.com,سهل AI,"Marketing, ads & SEO",6658,1110,-1,Stripe Checkout,673581,https://cashflowing.app/en/sites/sahalai.com
+524,4923,genematic.ai,Genematic,Video & image generation,6654,1109,,Stripe Checkout,1033268,https://cashflowing.app/en/sites/genematic.ai
+525,4924,koe.sh,Koe,Video & image generation,6653,1109,,Stripe Checkout,1064392,https://cashflowing.app/en/sites/koe.sh
+526,4925,kling3.io,Kling AI,Video & image generation,6650,1108,,Stripe Checkout,223607,https://cashflowing.app/en/sites/kling3.io
+527,4933,whitebridge.ai,Whitebridge.ai,Search & data,6636,1106,,Stripe Checkout,,https://cashflowing.app/en/sites/whitebridge.ai
+528,4945,distribb.io,Distribb,"Marketing, ads & SEO",6613,1102,,Stripe Checkout,531474,https://cashflowing.app/en/sites/distribb.io
+529,4956,abliteration.ai,Abliteration,Model APIs & inference,6578,1096,,Stripe Checkout,99758,https://cashflowing.app/en/sites/abliteration.ai
+530,4978,poixe.com,Poixe AI,Model APIs & inference,6512,1085,-1,Stripe Checkout,1182588,https://cashflowing.app/en/sites/poixe.com
+531,4981,nijijourney.com,Niji Journey,Video & image generation,6507,1085,,Stripe Checkout,102331,https://cashflowing.app/en/sites/nijijourney.com
+532,4988,aio.fm,aio.fm,Video & image generation,6488,1081,,Stripe Checkout,945198,https://cashflowing.app/en/sites/aio.fm
+533,4990,atomicbot.ai,Atomic Bot,Agents & automation,6478,1080,-1,Stripe Checkout,,https://cashflowing.app/en/sites/atomicbot.ai
+534,4999,clickstudio.co,Click Studio,Video & image generation,6469,1078,-1,Stripe Checkout,6194210,https://cashflowing.app/en/sites/clickstudio.co
+535,5008,bridgemind.ai,BridgeMind,Coding agents & app builders,6451,1075,-1,Stripe Checkout,224065,https://cashflowing.app/en/sites/bridgemind.ai
+536,5014,acestudio.cn,ACE Studio,"Voice, music & audio",6428,1071,-1,Stripe Checkout,954174,https://cashflowing.app/en/sites/acestudio.cn
+537,5018,nativpost.com,NativPost,"Writing, detection & translation",6419,1070,-0.121,Paystack,7313054,https://cashflowing.app/en/sites/nativpost.com
+538,5031,explee.com,Explee,"Marketing, ads & SEO",6391,1065,,Stripe Checkout,45317,https://cashflowing.app/en/sites/explee.com
+539,5033,focalml.com,Focal,Video & image generation,6384,1064,-1,Stripe Checkout,214154,https://cashflowing.app/en/sites/focalml.com
+540,5037,mulerouter.ai,MuleRouter,Model APIs & inference,6375,1063,,Stripe Checkout,1294823,https://cashflowing.app/en/sites/mulerouter.ai
+541,5039,accio-ai.com,Accio Work,Agents & automation,6364,1061,,Stripe Checkout,128815,https://cashflowing.app/en/sites/accio-ai.com
+542,5042,glif.app,Glif,Video & image generation,6359,1060,-1,Stripe Checkout,266930,https://cashflowing.app/en/sites/glif.app
+543,5046,aizolo.com,AiZolo,Chatbots & companions,6341,1057,,Dodo Payments,,https://cashflowing.app/en/sites/aizolo.com
+544,5050,autoae.online,AutoAE,Video & image generation,6337,1056,,Stripe Checkout,122299,https://cashflowing.app/en/sites/autoae.online
+545,5052,autoeditai.net,AutoEdit,Video & image generation,6333,1056,-1,Stripe Checkout,320268,https://cashflowing.app/en/sites/autoeditai.net
+546,5054,aidocmaker.com,AI Doc Maker,"Writing, detection & translation",6324,1054,,Stripe Checkout,112393,https://cashflowing.app/en/sites/aidocmaker.com
+547,5058,aisa.one,AIsa,Search & data,6316,1053,,Stripe Checkout,,https://cashflowing.app/en/sites/aisa.one
+548,5065,fitnessai.com,FitnessAI,Lifestyle & wellbeing,6289,1048,-0.822,Stripe Payment Links,,https://cashflowing.app/en/sites/fitnessai.com
+549,5078,kundligpt.com,KundliGPT,Lifestyle & wellbeing,6256,1043,-0.385,Dodo Payments,60948,https://cashflowing.app/en/sites/kundligpt.com
+550,5079,heymark.ai,HeyMark,"Marketing, ads & SEO",6247,1041,,Stripe Checkout,,https://cashflowing.app/en/sites/heymark.ai
+551,5080,origami.chat,Origami,"Marketing, ads & SEO",6242,1040,,Stripe Checkout,219369,https://cashflowing.app/en/sites/origami.chat
+552,5084,clickcast.tech,ClickCast,Video & image generation,6222,1037,-0.944,Dodo Payments,2722690,https://cashflowing.app/en/sites/clickcast.tech
+553,5094,tinyhumans.ai,Tiny Humans,Agents & automation,6208,1035,-1,Stripe Checkout,819644,https://cashflowing.app/en/sites/tinyhumans.ai
+554,5097,pebblely.com,Pebblely,Video & image generation,6203,1034,-0.337,Stripe Payment Links,,https://cashflowing.app/en/sites/pebblely.com
+555,5098,ecogpt.com,EcoGPT,Chatbots & companions,6199,1033,,Stripe Checkout,17549,https://cashflowing.app/en/sites/ecogpt.com
+556,5110,jxp.com,JXP,Video & image generation,6178,1030,,Stripe Checkout,177737,https://cashflowing.app/en/sites/jxp.com
+557,5111,voicedub.ai,VoiceDub,"Voice, music & audio",6175,1029,,Stripe Checkout,121569,https://cashflowing.app/en/sites/voicedub.ai
+558,5116,gpai.app,GPAI,Study & education,6171,1029,-0.918,Dodo Payments,106613,https://cashflowing.app/en/sites/gpai.app
+559,5119,mystylus.ai,myStylus,Study & education,6165,1028,-1,Stripe Checkout,587712,https://cashflowing.app/en/sites/mystylus.ai
+560,5130,cortia.io,Cortia,Video & image generation,6142,1024,,Stripe Checkout,691943,https://cashflowing.app/en/sites/cortia.io
+561,5136,macwhisper.net,MacWhisper,"Voice, music & audio",6129,1022,-1,Gumroad,,https://cashflowing.app/en/sites/macwhisper.net
+562,5169,rankai.ai,RankAI,"Marketing, ads & SEO",6074,1012,,Stripe Checkout,1209572,https://cashflowing.app/en/sites/rankai.ai
+563,5188,kimchi.dev,Kimchi Dev,Coding agents & app builders,6048,1008,,Stripe Checkout,,https://cashflowing.app/en/sites/kimchi.dev
+564,5195,aivanalabs.com,AivanaLabs,Video & image generation,6028,1005,-1,Stripe Checkout,1583299,https://cashflowing.app/en/sites/aivanalabs.com
+565,5204,vidninjas.com,VidNinjas,"Marketing, ads & SEO",6010,1002,,Stripe Checkout,1027470,https://cashflowing.app/en/sites/vidninjas.com
+566,5305,thewhetstone.ai,The Whetstone,Productivity & meetings,5781,964,,Stripe Payment Links,,https://cashflowing.app/en/sites/thewhetstone.ai
+567,5442,contractorlane.com,Contractor Lane,Professional & business,5474,912,,Stripe Payment Links,10990489,https://cashflowing.app/en/sites/contractorlane.com
+568,5457,ki-flow.com,KI Flow,Agents & automation,5435,906,-1,Stripe Payment Links,,https://cashflowing.app/en/sites/ki-flow.com
+569,5466,undetectr.com,Undetectr,"Voice, music & audio",5427,905,-0.203,Stripe Payment Links,208108,https://cashflowing.app/en/sites/undetectr.com
+570,5495,tryvoiceink.com,VoiceInk,"Voice, music & audio",5360,893,-0.991,Polar,650679,https://cashflowing.app/en/sites/tryvoiceink.com
+571,5516,arbifx.com,ArbiFX,Video & image generation,5315,886,,Creem,,https://cashflowing.app/en/sites/arbifx.com
+572,5588,alice.tech,Alice,Study & education,5122,854,-1,Stripe Payment Links,,https://cashflowing.app/en/sites/alice.tech
+573,5589,wideframe.com,Wideframe,Video & image generation,5116,853,-1,Stripe Payment Links,,https://cashflowing.app/en/sites/wideframe.com
+574,5592,podsqueeze.com,Podsqueeze,"Writing, detection & translation",5107,851,,Stripe Payment Links,264437,https://cashflowing.app/en/sites/podsqueeze.com
+575,5622,backlinkgpt.com,BacklinkGPT,"Marketing, ads & SEO",5051,842,-0.412,Polar,2786283,https://cashflowing.app/en/sites/backlinkgpt.com
+576,5677,llamagen.ai,LlamaGen AI,Video & image generation,4925,821,,Lemon Squeezy,122779,https://cashflowing.app/en/sites/llamagen.ai
+577,5684,3daistudio.com,3D AI Studio,3D generation,4913,819,-0.752,Lemon Squeezy,66184,https://cashflowing.app/en/sites/3daistudio.com
+578,5730,ovidium.fr,Ovidium,Agents & automation,4813,802,,Mollie,,https://cashflowing.app/en/sites/ovidium.fr
+579,5762,aivoicemouse.com,AI Voice Mouse,"Voice, music & audio",4718,786,,Stripe Payment Links,,https://cashflowing.app/en/sites/aivoicemouse.com
+580,5770,droprompt.com,Droprompt,Agents & automation,4707,785,,Polar,2052166,https://cashflowing.app/en/sites/droprompt.com
+581,5772,composio.dev,Composio,Agents & automation,4703,784,-0.476,Gumroad,20666,https://cashflowing.app/en/sites/composio.dev
+582,5844,transcriptx.ai,TranscriptX,"Voice, music & audio",4525,754,,Polar,,https://cashflowing.app/en/sites/transcriptx.ai
+583,5864,photta.app,Photta,Video & image generation,4487,748,-0.905,Polar,,https://cashflowing.app/en/sites/photta.app
+584,5882,openresearch.sh,OpenResearch,Coding agents & app builders,4424,737,,Polar,568571,https://cashflowing.app/en/sites/openresearch.sh
+585,5910,gitlawb.com,Gitlawb,Agents & automation,4348,725,,Polar,634746,https://cashflowing.app/en/sites/gitlawb.com
+586,5948,userightclick.app,Right Click,Study & education,4245,708,-1,Stripe Payment Links,2654748,https://cashflowing.app/en/sites/userightclick.app
+587,5997,felixcraft.ai,Felix Craft,Agents & automation,4147,691,,Stripe Payment Links,,https://cashflowing.app/en/sites/felixcraft.ai
+588,6016,promptus.ai,Promptus,Video & image generation,4097,683,-0.853,Stripe Payment Links,184432,https://cashflowing.app/en/sites/promptus.ai
+589,6021,easymotion.io,EasyMotion,Video & image generation,4086,681,,Polar,354863,https://cashflowing.app/en/sites/easymotion.io
+590,6026,aituber.app,AITuber,Video & image generation,4079,680,-0.267,Polar,,https://cashflowing.app/en/sites/aituber.app
+591,6061,dropmagic.ai,DropMagic,Coding agents & app builders,4023,671,,Stripe Payment Links,,https://cashflowing.app/en/sites/dropmagic.ai
+592,6110,infinite-talk.net,Infinite Talk,Video & image generation,3919,653,,Dodo Payments,,https://cashflowing.app/en/sites/infinite-talk.net
+593,6119,logie5.com,Logie5,"Marketing, ads & SEO",3880,647,,Stripe Payment Links,3148310,https://cashflowing.app/en/sites/logie5.com
+594,6152,greenpt.ai,GreenPT,Chatbots & companions,3822,637,,Mollie,,https://cashflowing.app/en/sites/greenpt.ai
+595,6237,scarvion.com,Scarvion,Agents & automation,3663,611,-1,Stripe Payment Links,,https://cashflowing.app/en/sites/scarvion.com
+596,6290,gentletext.com,GentleText,"Writing, detection & translation",3574,596,,Polar,976404,https://cashflowing.app/en/sites/gentletext.com
+597,6305,kyukoma.com,Kyukoma,Video & image generation,3550,592,,Polar,1330002,https://cashflowing.app/en/sites/kyukoma.com
+598,6339,seadance.io,Seadance,Video & image generation,3501,584,,Creem,174042,https://cashflowing.app/en/sites/seadance.io
+599,6342,dialagram.me,Dialagram,Model APIs & inference,3489,582,-0.983,Dodo Payments,9804918,https://cashflowing.app/en/sites/dialagram.me
+600,6409,promptbase.shop,PromptBase,Study & education,3347,558,,Dodo Payments,1919686,https://cashflowing.app/en/sites/promptbase.shop
+601,6456,nohli.com,Nohli,Study & education,3250,542,,Stripe Payment Links,5018043,https://cashflowing.app/en/sites/nohli.com
+602,6471,smartreply.io,SmartReply,"Marketing, ads & SEO",3232,539,,Stripe Payment Links,,https://cashflowing.app/en/sites/smartreply.io
+603,6475,macgpt.com,MacGPT,Chatbots & companions,3225,538,,Gumroad,1074952,https://cashflowing.app/en/sites/macgpt.com
+604,6484,appthetics.com,Appthetics,Coding agents & app builders,3197,533,-0.569,Polar,1463961,https://cashflowing.app/en/sites/appthetics.com
+605,6531,vibedhost.com,VibedHost,Coding agents & app builders,3127,521,,Creem,3331139,https://cashflowing.app/en/sites/vibedhost.com
+606,6553,writereal.online,WriteReal,"Writing, detection & translation",3084,514,,Polar,5196361,https://cashflowing.app/en/sites/writereal.online
+607,6660,stablediffusionweb.com,Stable Diffusion Online,Video & image generation,2907,485,-1,Creem,49027,https://cashflowing.app/en/sites/stablediffusionweb.com
+608,6692,dressr.ai,Dressr,Video & image generation,2871,479,-1,Dodo Payments,,https://cashflowing.app/en/sites/dressr.ai
+609,6702,mindmapai.app,MindMap AI,Productivity & meetings,2855,476,,Stripe Payment Links,98989,https://cashflowing.app/en/sites/mindmapai.app
+610,6706,magic3d.io,Magic3D,3D generation,2850,475,,Creem,345276,https://cashflowing.app/en/sites/magic3d.io
+611,6727,artiphoria.ai,Artiphoria,Video & image generation,2817,470,,Stripe Payment Links,,https://cashflowing.app/en/sites/artiphoria.ai
+612,6869,translatetube.io,TranslateTube,"Writing, detection & translation",2638,440,,Polar,1276810,https://cashflowing.app/en/sites/translatetube.io
+613,6883,yttranscript.ai,YTTranscript,"Writing, detection & translation",2626,438,,Dodo Payments,248595,https://cashflowing.app/en/sites/yttranscript.ai
+614,6933,chatbotapp.ai,Chatbot App,Chatbots & companions,2570,428,-1,Paddle,,https://cashflowing.app/en/sites/chatbotapp.ai
+615,6953,getputpad.com,Putpad,Agents & automation,2551,425,,Stripe Payment Links,,https://cashflowing.app/en/sites/getputpad.com
+616,6991,getclaw.sh,GetClaw,Agents & automation,2505,418,-1,Polar,2210898,https://cashflowing.app/en/sites/getclaw.sh
+617,7040,verselab.ai,VerseLab,"Writing, detection & translation",2449,408,,Polar,4929972,https://cashflowing.app/en/sites/verselab.ai
+618,7054,stemsplit.io,StemSplit,"Voice, music & audio",2433,406,-0.928,Dodo Payments,197154,https://cashflowing.app/en/sites/stemsplit.io
+619,7085,scira.ai,Scira,Search & data,2404,401,,Dodo Payments,685483,https://cashflowing.app/en/sites/scira.ai
+620,7107,chatprd.ai,ChatPRD,Productivity & meetings,2381,397,,Stripe Payment Links,,https://cashflowing.app/en/sites/chatprd.ai
+621,7122,kumawat.site,Kumawat,"Voice, music & audio",2365,394,-1,Polar,,https://cashflowing.app/en/sites/kumawat.site
+622,7129,pixnova.ai,Pixnova,Video & image generation,2353,392,,Polar,233531,https://cashflowing.app/en/sites/pixnova.ai
+623,7131,aiborta.com,Aiborta,Agents & automation,2353,392,,Square,657656,https://cashflowing.app/en/sites/aiborta.com
+624,7143,getworknet.ai,WorkNet,Agents & automation,2342,390,,Stripe Payment Links,,https://cashflowing.app/en/sites/getworknet.ai
+625,7206,glaido.com,Glaido,"Voice, music & audio",2269,378,,Polar,,https://cashflowing.app/en/sites/glaido.com
+626,7220,snapdeck.app,SnapDeck,Productivity & meetings,2256,376,,Polar,1828442,https://cashflowing.app/en/sites/snapdeck.app
+627,7237,notecleaner.com,NoteCleaner,"Writing, detection & translation",2236,373,,Polar,555010,https://cashflowing.app/en/sites/notecleaner.com
+628,7255,ytzolo.com,YTZolo,"Marketing, ads & SEO",2218,370,,Dodo Payments,,https://cashflowing.app/en/sites/ytzolo.com
+629,7264,imagerouter.io,ImageRouter,Model APIs & inference,2206,368,,Stripe Payment Links,1450931,https://cashflowing.app/en/sites/imagerouter.io
+630,7268,mjapi.io,MJAPI,Model APIs & inference,2201,367,,Gumroad,3571447,https://cashflowing.app/en/sites/mjapi.io
+631,7270,agentmax.dev,AgentMax,Agents & automation,2200,367,,Polar,13390338,https://cashflowing.app/en/sites/agentmax.dev
+632,7278,resumma.com,Resumma,"Writing, detection & translation",2192,365,,Dodo Payments,,https://cashflowing.app/en/sites/resumma.com
+633,7341,craisee.com,Craisee,Video & image generation,2133,356,,Creem,3567990,https://cashflowing.app/en/sites/craisee.com
+634,7374,zoice.com,Zoice,Video & image generation,2093,349,,Polar,,https://cashflowing.app/en/sites/zoice.com
+635,7400,replyguy.com,ReplyGuy,"Marketing, ads & SEO",2072,345,,Lemon Squeezy,3183694,https://cashflowing.app/en/sites/replyguy.com
+636,7412,whispertranscribe.com,Whisper Transcribe,"Voice, music & audio",2067,345,,Lemon Squeezy,394939,https://cashflowing.app/en/sites/whispertranscribe.com
+637,7494,radarkit.ai,RadarKit,"Marketing, ads & SEO",1999,333,,Polar,903141,https://cashflowing.app/en/sites/radarkit.ai
+638,7506,rendercv.com,RenderCV,Productivity & meetings,1988,331,,Polar,621824,https://cashflowing.app/en/sites/rendercv.com
+639,7527,imagenhub.ai,ImagenHub,Video & image generation,1970,328,,Polar,,https://cashflowing.app/en/sites/imagenhub.ai
+640,7634,mocklive.ai,MockLive,Study & education,1894,316,,Dodo Payments,5188528,https://cashflowing.app/en/sites/mocklive.ai
+641,7658,spokenly.app,Spokenly,"Voice, music & audio",1870,312,,Polar,314086,https://cashflowing.app/en/sites/spokenly.app
+642,7668,meigen.ai,MeiGen,Video & image generation,1865,311,,Dodo Payments,21251,https://cashflowing.app/en/sites/meigen.ai
+643,7691,vibecat.app,VibeCat,Coding agents & app builders,1848,308,,Polar,,https://cashflowing.app/en/sites/vibecat.app
+644,7705,kashie.ai,Kashie,"Voice, music & audio",1833,306,,Polar,1755455,https://cashflowing.app/en/sites/kashie.ai
+645,7774,openadapter.in,OpenAdapter,Model APIs & inference,1779,297,,Dodo Payments,,https://cashflowing.app/en/sites/openadapter.in
+646,7830,growingupvideo.com,Growing Up Video,Video & image generation,1745,291,,Polar,1806979,https://cashflowing.app/en/sites/growingupvideo.com
+647,7947,remixai.io,Remix AI,Video & image generation,1679,280,,Dodo Payments,422969,https://cashflowing.app/en/sites/remixai.io
+648,7962,siteflipmarket.com,SiteFlip Market,Agents & automation,1671,279,,Paystack,,https://cashflowing.app/en/sites/siteflipmarket.com
+649,8032,toolsaday.com,ToolsADay,"Writing, detection & translation",1631,272,,Lemon Squeezy,58853,https://cashflowing.app/en/sites/toolsaday.com
+650,8033,trysmooth.ai,Smooth,Productivity & meetings,1631,272,,Polar,1115563,https://cashflowing.app/en/sites/trysmooth.ai
+651,8081,autrans.online,Autrans,"Voice, music & audio",1603,267,,Paystack,7530970,https://cashflowing.app/en/sites/autrans.online
+652,8089,bidsparq.com,BidSparq,Search & data,1601,267,,Polar,2133853,https://cashflowing.app/en/sites/bidsparq.com
+653,8132,vibeseo.dev,VibeSEO,"Writing, detection & translation",1577,263,,Polar,2169514,https://cashflowing.app/en/sites/vibeseo.dev
+654,8147,genmax.io,GenMax,"Voice, music & audio",1567,261,,Polar,941684,https://cashflowing.app/en/sites/genmax.io
+655,8197,linksbubble.com,LinksBubble,Productivity & meetings,1546,258,,Gumroad,,https://cashflowing.app/en/sites/linksbubble.com
+656,8292,filternote.com,FilterNote,"Writing, detection & translation",1500,250,,Polar,1266972,https://cashflowing.app/en/sites/filternote.com
+657,8293,unmarkai.net,UnmarkAI,Video & image generation,1500,250,,Dodo Payments,503500,https://cashflowing.app/en/sites/unmarkai.net
+658,8402,raisehunt.com,RaiseHunt,Professional & business,1442,240,,Dodo Payments,10345835,https://cashflowing.app/en/sites/raisehunt.com
+659,8479,picvo.ai,Picvo,Video & image generation,1404,234,,Creem,3805533,https://cashflowing.app/en/sites/picvo.ai
+660,8492,mindko.com,Mindko,Study & education,1398,233,,Lemon Squeezy,,https://cashflowing.app/en/sites/mindko.com
+661,8513,genviral.io,Genviral,"Marketing, ads & SEO",1389,232,,Polar,1814438,https://cashflowing.app/en/sites/genviral.io
+662,8523,prodmgmt.world,ProdMgmt World,Productivity & meetings,1382,230,,Polar,1572826,https://cashflowing.app/en/sites/prodmgmt.world
+663,8530,cocodly.com,Cocodly,Coding agents & app builders,1380,230,,Polar,901016,https://cashflowing.app/en/sites/cocodly.com
+664,8641,creativeclaw.co,Creative Claw,Video & image generation,1327,221,,Polar,,https://cashflowing.app/en/sites/creativeclaw.co
+665,8642,toolbit.ai,Toolbit,Search & data,1327,221,,Dodo Payments,2279224,https://cashflowing.app/en/sites/toolbit.ai
+666,8655,wafflestudio.app,Waffle Studio,Video & image generation,1322,220,,Polar,,https://cashflowing.app/en/sites/wafflestudio.app
+667,8692,flux1ai.com,Flux1 AI,Video & image generation,1310,218,,Dodo Payments,261960,https://cashflowing.app/en/sites/flux1ai.com
+668,8712,launchvideo.dev,Launch Video,Video & image generation,1300,217,,Polar,,https://cashflowing.app/en/sites/launchvideo.dev
+669,8740,jobaholic.app,Jobaholic,Productivity & meetings,1292,215,,Lemon Squeezy,,https://cashflowing.app/en/sites/jobaholic.app
+670,8748,shortscrafter.com,ShortsCrafter,Video & image generation,1290,215,,Creem,3296720,https://cashflowing.app/en/sites/shortscrafter.com
+671,8864,makeinfluencer.ai,MakeInfluencer,Video & image generation,1253,209,,Dodo Payments,376013,https://cashflowing.app/en/sites/makeinfluencer.ai
+672,8882,nano-banana.ai,Nano Banana,Video & image generation,1248,208,,Creem,461648,https://cashflowing.app/en/sites/nano-banana.ai
+673,8921,podwise.ai,Podwise,Productivity & meetings,1229,205,,Lemon Squeezy,471248,https://cashflowing.app/en/sites/podwise.ai
+674,8959,omata.io,Omata,Agents & automation,1216,203,,Lemon Squeezy,3243778,https://cashflowing.app/en/sites/omata.io
+675,8975,zimmwriter.com,ZimmWriter,"Writing, detection & translation",1211,202,,Gumroad,,https://cashflowing.app/en/sites/zimmwriter.com
+676,8987,pixexact.com,PixExact,Video & image generation,1205,201,,Creem,258868,https://cashflowing.app/en/sites/pixexact.com
+677,9020,phrasium.com,Phrasium,Study & education,1192,199,,Polar,5298456,https://cashflowing.app/en/sites/phrasium.com
+678,9037,vibe3d.ai,Vibe3D,Video & image generation,1187,198,,Dodo Payments,,https://cashflowing.app/en/sites/vibe3d.ai
+679,9064,flowbybunny.com,Flow by Bunny,Video & image generation,1178,196,,Gumroad,409982,https://cashflowing.app/en/sites/flowbybunny.com
+680,9111,blipai.app,Blip AI,"Voice, music & audio",1162,194,,Dodo Payments,2020191,https://cashflowing.app/en/sites/blipai.app
+681,9118,supercompareai.com,SuperCompare AI,Chatbots & companions,1159,193,,Polar,6070988,https://cashflowing.app/en/sites/supercompareai.com
+682,9128,webivus.com,Webivus,Agents & automation,1156,193,,Dodo Payments,,https://cashflowing.app/en/sites/webivus.com
+683,9185,booktranslator.ai,Book Translator,"Writing, detection & translation",1142,190,,Polar,1337574,https://cashflowing.app/en/sites/booktranslator.ai
+684,9331,transcribex.io,TranscribeX,"Voice, music & audio",1091,182,,Gumroad,2824867,https://cashflowing.app/en/sites/transcribex.io
+685,9351,getcandlekeep.com,CandleKeep,Productivity & meetings,1084,181,,Polar,4666158,https://cashflowing.app/en/sites/getcandlekeep.com
+686,9372,musicwave.ai,MusicWave,"Voice, music & audio",1074,179,,Polar,281899,https://cashflowing.app/en/sites/musicwave.ai
+687,9446,anymodel.org,AnyModel,Model APIs & inference,1052,175,,Polar,281792,https://cashflowing.app/en/sites/anymodel.org
+688,9447,readpdfaloud.com,Read PDF Aloud,"Voice, music & audio",1052,175,,Polar,188385,https://cashflowing.app/en/sites/readpdfaloud.com
