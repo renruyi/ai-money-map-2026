@@ -4,7 +4,16 @@
 
 ![AI Checkout Growth: +13.6% Total vs +0.7% Without #1](charts/01-ai-boom-flatline-en.png)
 
-## Key Findings
+## Fresh Update — October 2026 Checkout Shake-Up (Pulled Dec 6, 2026)
+
+![October 2026 Shake-Up: ElevenLabs retook #1](charts/06-october-2026-shakeup-en.png)
+
+- **ElevenLabs retook #1 in October:** surged **+90.3% MoM** to **2.34M** checkout visits, edging past **Higgsfield** (**2.13M**, +1.8% MoM).
+- **October AI movers:** **Kling** (+33.3% MoM to 499K, passing Runway), **Tripo3D** (+60.0% MoM to 406K, closing in on Meshy's 425K), **Fal.ai** (+11.8% to 515K), **OpenArt** (+9.6% to 522K), **GPTZero** (+18.9%), **Kimi** (+11.3%).
+- **Payment processors in October:** **Stripe Checkout** hit **43.92M** (+2.2% MoM), **Stripe Payment Links** jumped **+19.9% MoM** (3.62M), **Paddle** surged **+43.8% MoM** (+51.4% May→Oct), and **Dodo Payments** jumped **+36.8% MoM** (+159.8% May→Oct to 250K).
+- Full October JSON feed: `data/october-2026.json` / `https://cashflowing.app/api/october-2026.json`
+
+## Key Findings (Apr–Sep 2026 Full 22,010-Site Baseline)
 
 1. **Remove #1, and AI checkout growth drops from +13.6% to +0.7%:** Across all 688 AI products, monthly checkout visits rose +13.6% from April to September 2026. Remove `#1` ([higgsfield.ai](https://cashflowing.app/en/sites/higgsfield.ai), which surged 118× from 17.7K to 2.09M/mo), and the other **687 AI products combined grew +0.7%**. More AI apps shrank (**365**) than grew (**273**).
 2. **Small beat big 2.5×:** **51.8%** of smaller AI products (<5K checkout visits/mo) grew vs. only **21.0%** of larger incumbents.
